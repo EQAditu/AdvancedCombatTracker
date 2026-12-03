@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ControlText Form="FormEncounterLogs">
+    <Control ControlPath="root" UniqueName="cbOnlyResults" Text="只顯示&#xA;搜尋結果" />
+    <Control ControlPath="root" UniqueName="groupBox1" Text="在戰鬥日誌中尋找..." />
+    <Control ControlPath="root\groupBox1" UniqueName="btnSearchText" Text="以文字搜尋" />
+    <Control ControlPath="root\groupBox1" UniqueName="btnSearchRegex" Text="以正規表示式搜尋" />
+    <Control ControlPath="root\groupBox1" UniqueName="btnFindNext" Text="找下一個" />
+    <Control ControlPath="root\groupBox1" UniqueName="btnFindPrev" Text="找上一個" />
+    <Control ControlPath="root\groupBox2" UniqueName="btnCopyCombat" Text="複製戰鬥" />
+    <Control ControlPath="root\groupBox2" UniqueName="btnCopyResults" Text="複製結果" />
+    <Control ControlPath="root\groupBox2" UniqueName="btnCopySelection" Text="複製選取範圍" />
+    <Control ControlPath="root\groupBox2" UniqueName="btnCopyAll" Text="全部複製" />
+</ControlText>

@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ControlText Form="FormXmlSettingsIO">
+    <Control ControlPath="root" UniqueName="linkLabelAppData" Text="應用程式資料資料夾" />
+    <Control ControlPath="root\groupBox2" UniqueName="label1" Text="這個功能不應該用來備份完整的 ACT 設定。請按「應用程式資料資料夾」連結，把裡面的 Config 資料夾複製到安全的地方。" />
+    <Control ControlPath="root\groupBox2" UniqueName="cbFormSizes" Text="ACT 視窗位置／大小" />
+    <Control ControlPath="root\groupBox2" UniqueName="cbPerfWizard" Text="效能精靈設定" />
+    <Control ControlPath="root\groupBox2" UniqueName="cbSpellTimersSound" Text="技能計時器音效設定" />
+    <Control ControlPath="root\groupBox2" UniqueName="cbSpellTimersEnabled" Text="技能計時器啟用核取方塊" />
+    <Control ControlPath="root\groupBox2" UniqueName="cbSpellTimers" Text="技能計時器清單" />
+    <Control ControlPath="root\groupBox2" UniqueName="cbCustomTriggers" Text="自訂觸發器" />
+    <Control ControlPath="root" UniqueName="groupBox1" Text="「選項」分頁設定" />
+    <Control ControlPath="root\groupBox1" UniqueName="checkBox24" Text="色彩與字型設定" />
+    <Control ControlPath="root\groupBox1" UniqueName="checkBox17" Text="輸出顯示" />
+    <Control ControlPath="root\groupBox1" UniqueName="cbDataCorrectAbility" Text="技能重新導向" />
+    <Control ControlPath="root\groupBox1" UniqueName="cbSelectiveParsing" Text="選擇性解析設定" />
+    <Control ControlPath="root\groupBox1" UniqueName="cbDataCorrectMisc" Text="其他" />
+    <Control ControlPath="root\groupBox1" UniqueName="cbColorsMisc" Text="其他" />
+    <Control ControlPath="root\groupBox1" UniqueName="cbDataCorrectRename" Text="戰鬥單位改名" />
+    <Control ControlPath="root\groupBox1" UniqueName="cbColorsGraphing" Text="圖表" />
+    <Control ControlPath="root\groupBox1" UniqueName="checkBox32" Text="資料修正" />
+    <Control ControlPath="root\groupBox1" UniqueName="cbColorsMain" Text="主要使用者介面" />
+    <Control ControlPath="root\groupBox1" UniqueName="cbOutputHtml" Text="產生 HTML 檔案" />
+    <Control ControlPath="root\groupBox1" UniqueName="cbOutputWebServer" Text="ACT 網頁伺服器" />
+    <Control ControlPath="root\groupBox1" UniqueName="cbOutputText" Text="文字匯出設定" />
+    <Control ControlPath="root\groupBox1" UniqueName="cbOutputMini" Text="迷你統計視窗" />
+    <Control ControlPath="root\groupBox1" UniqueName="cbOutputGraphing" Text="圖表" />
+    <Control ControlPath="root\groupBox1" UniqueName="cbTableAt" Text="攻擊類型檢視選項" />
+    <Control ControlPath="root\groupBox1" UniqueName="cbTableDt" Text="傷害類型檢視選項" />
+    <Control ControlPath="root\groupBox1" UniqueName="cbTableCd" Text="戰鬥單位檢視選項" />
+    <Control ControlPath="root\groupBox1" UniqueName="cbTableEnc" Text="戰鬥檢視選項" />
+    <Control ControlPath="root\groupBox1" UniqueName="cbTableZone" Text="區域檢視選項" />
+    <Control ControlPath="root\groupBox1" UniqueName="cbEncCulling" Text="戰鬥清理" />
+    <Control ControlPath="root\groupBox1" UniqueName="cbTableGeneral" Text="一般" />
+    <Control ControlPath="root\groupBox1" UniqueName="cbXmlSubs" Text="XML 設定訂閱" />
+    <Control ControlPath="root\groupBox1" UniqueName="checkBox9" Text="主表格／戰鬥" />
+    <Control ControlPath="root\groupBox1" UniqueName="checkBox5" Text="設定匯入／匯出" />
+    <Control ControlPath="root\groupBox1" UniqueName="cbXmlSnippets" Text="XML 分享片段" />
+    <Control ControlPath="root\groupBox1" UniqueName="cbSoundSettings" Text="音效設定" />
+    <Control ControlPath="root\groupBox1" UniqueName="cbMisc" Text="其他" />
+    <Control ControlPath="root" UniqueName="btnSave" Text="儲存..." />
+    <Control ControlPath="root" UniqueName="btnCancel" Text="取消" />
+</ControlText>

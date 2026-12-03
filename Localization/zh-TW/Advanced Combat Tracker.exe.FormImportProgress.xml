@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ControlText Form="FormImportProgress">
+    <Control ControlPath="root" UniqueName="gbPov" Text="選擇觀點角色" />
+    <Control ControlPath="root\gbPov" UniqueName="btnOk" Text="使用上方設定" />
+    <Control ControlPath="root\gbPov" UniqueName="label1" Text="角色名稱：" />
+    <Control ControlPath="root" UniqueName="groupBox3" Text="批次統計" />
+    <Control ControlPath="root\groupBox3" UniqueName="lblLabels2" Text="花費時間：&#xA;已讀取行數：&#xA;每秒行數：&#xA;已讀取字元數：&#xA;每秒字元數：&#xA;" />
+    <Control ControlPath="root" UniqueName="groupBox2" Text="檔案統計" />
+    <Control ControlPath="root\groupBox2" UniqueName="lblLabels" Text="花費時間：&#xA;已讀取行數：&#xA;每秒行數：&#xA;已讀取字元數：&#xA;每秒字元數：" />
+    <Control ControlPath="root" UniqueName="groupBox1" Text="進度" />
+    <Control ControlPath="root\groupBox1" UniqueName="lblFileProgress" Text="進度：0%" />
+    <Control ControlPath="root\groupBox1" UniqueName="lblBatchCount" Text="批次 0 / 0" />
+    <Control ControlPath="root\groupBox4" UniqueName="btnClose" Text="關閉" />
+</ControlText>

@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ControlText Form="FormSpellRecastCalc">
+    <Control ControlPath="root" UniqueName="cbUseRecastCalcs" Text="以縮短冷卻 AA 重新計算" />
+    <Control ControlPath="root" UniqueName="cbRestrictShortDelays" Text="使用 12～120 秒之間的間隔" />
+    <Control ControlPath="root" UniqueName="btnSendToTimers" Text="傳送到計時器" />
+    <Control ControlPath="root" UniqueName="btnClose" Text="關閉" />
+</ControlText>

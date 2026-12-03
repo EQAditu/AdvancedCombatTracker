@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ControlText Form="FormUpdater">
+    <Control ControlPath="root" UniqueName="btnCancel" Text="取消" />
+    <Control ControlPath="root" UniqueName="label1" Text="目前版本：" />
+    <Control ControlPath="root" UniqueName="label2" Text="網路版本：" />
+    <Control ControlPath="root" UniqueName="btnUpdate" Text="更新" />
+    <Control ControlPath="root" UniqueName="btnDownload" Text="下載" />
+</ControlText>

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ControlText Form="FormScratchRange">
+    <Control ControlPath="root" UniqueName="btnOk" Text="確定" />
+    <Control ControlPath="root" UniqueName="groupBox2" Text="輸入時間範圍" />
+    <Control ControlPath="root\groupBox2\tableLayoutPanel1" UniqueName="label1" Text="範圍開始" />
+    <Control ControlPath="root\groupBox2\tableLayoutPanel1" UniqueName="label2" Text="範圍結束" />
+    <Control ControlPath="root\groupBox2\tableLayoutPanel1" UniqueName="label3" Text="時間碼（可和其他視窗互相複製／貼上）" />
+    <Control ControlPath="root\groupBox2\tableLayoutPanel1" UniqueName="btnPasteCodes" Text="貼上" />
+    <Control ControlPath="root\groupBox2\tableLayoutPanel1" UniqueName="btnCopyCodes" Text="複製" />
+    <Control ControlPath="root" UniqueName="groupBox1" Text="滑動時間範圍" />
+    <Control ControlPath="root\groupBox1" UniqueName="label5" Text="結束" />
+    <Control ControlPath="root\groupBox1" UniqueName="label4" Text="開始" />
+</ControlText>

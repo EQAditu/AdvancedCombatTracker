@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ControlText Form="FormEncounterVcr">
+    <Control ControlPath="root\panel2" UniqueName="lblStatus" Text="已暫停" />
+    <Control ControlPath="root\panel1" UniqueName="cbLinkToEnc" Text="即時模式" />
+    <Control ControlPath="root\panel1" UniqueName="cbRadialDisplay" Text="以環形排列戰鬥單位" />
+    <Control ControlPath="root\panel1" UniqueName="cbOutlineTraces" Text="描繪軌跡指標外框" />
+    <Control ControlPath="root\panel1" UniqueName="label2" Text="秒" />
+    <Control ControlPath="root\panel1" UniqueName="label1" Text="殘影" />
+    <Control ControlPath="root\panel1" UniqueName="cbPersistantMobs" Text="保留非作用中的怪物" />
+    <Control ControlPath="root\panel1" UniqueName="label3" Text="傷害門檻 K" />
+</ControlText>
