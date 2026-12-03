@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ControlText Form="FormTimeLine">
+    <Control ControlPath="root" UniqueName="groupBox" Text="事件切換" />
+    <Control ControlPath="root\groupBox" UniqueName="btnInvertChecked" Text="反轉勾選" />
+    <Control ControlPath="root\groupBox" UniqueName="btnCheckAll" Text="全部勾選" />
+    <Control ControlPath="root\groupBox" UniqueName="btnApplyRecalc" Text="套用上方設定並重新計算" />
+    <Control ControlPath="root\groupBox" UniqueName="label2" Text="取樣精細度（秒）" />
+    <Control ControlPath="root\groupBox" UniqueName="cbGlobalMaxLimit" Text="同類型的列使用相同比例" />
+    <Control ControlPath="root\groupBox" UniqueName="cbTLIncomingHealing" Text="承受治療" />
+    <Control ControlPath="root\groupBox" UniqueName="cbTLOutgoingHealing" Text="輸出治療" />
+    <Control ControlPath="root\groupBox" UniqueName="cbTLIncomingDamage" Text="承受傷害" />
+    <Control ControlPath="root\groupBox" UniqueName="cbTLOutDamage" Text="輸出傷害" />
+    <Control ControlPath="root\groupBox" UniqueName="cbTLRollingAvg" Text="使用移動平均繪圖（非分段）" />
+    <Control ControlPath="root\groupBox" UniqueName="label1" Text="戰鬥單位分組" />
+</ControlText>

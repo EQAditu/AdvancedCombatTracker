@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ControlText Form="FormSpellTimers">
+    <Control ControlPath="root" UniqueName="btnClearSearch" Text="清除" />
+    <Control ControlPath="root" UniqueName="groupBox1" Text="計時器個別設定" />
+    <Control ControlPath="root\groupBox1\tableLayoutPanel2" UniqueName="label17" Text="AE／技能／自訂觸發器名稱" />
+    <Control ControlPath="root\groupBox1\tableLayoutPanel2" UniqueName="label1" Text="計時器週期（秒）" />
+    <Control ControlPath="root\groupBox1\tableLayoutPanel2" UniqueName="label9" Text="從畫面移除計時器的時間點" />
+    <Control ControlPath="root\groupBox1\tableLayoutPanel2" UniqueName="label3" Text="警告時間點（秒）" />
+    <Control ControlPath="root\groupBox1\tableLayoutPanel2" UniqueName="label23" Text="限定在分類區域或怪物" />
+    <Control ControlPath="root\groupBox1\tableLayoutPanel2" UniqueName="label22" Text="分類" />
+    <Control ControlPath="root\groupBox1\tableLayoutPanel2" UniqueName="label21" Text="顯示在面板 B" />
+    <Control ControlPath="root\groupBox1\tableLayoutPanel2" UniqueName="label20" Text="顯示在面板 A" />
+    <Control ControlPath="root\groupBox1\tableLayoutPanel2" UniqueName="label19" Text="允許計時器修正值影響此項" />
+    <Control ControlPath="root\groupBox1\tableLayoutPanel2" UniqueName="label18" Text="顯示圓形計時器" />
+    <Control ControlPath="root\groupBox1\tableLayoutPanel2" UniqueName="label4" Text="將計時器限定在「白名單」" />
+    <Control ControlPath="root\groupBox1\tableLayoutPanel2" UniqueName="label2" Text="還有剩餘時間時忽略計時器重新開始" />
+    <Control ControlPath="root\groupBox1\tableLayoutPanel2" UniqueName="label24" Text="不使用 DoT 跳數，只在重新施放時重新開始" />
+    <Control ControlPath="root\splitContainer2\" UniqueName="btnAddEdit" Text="新增／編輯(&amp;E)" />
+    <Control ControlPath="root\splitContainer2\" UniqueName="btnRemove" Text="移除(&amp;R)" />
+    <Control ControlPath="root" UniqueName="groupBox4" Text="限定計時器白名單" />
+    <Control ControlPath="root\groupBox4" UniqueName="btnWhiteListRemove" Text="移除" />
+    <Control ControlPath="root\groupBox4" UniqueName="btnWhiteListAdd" Text="新增" />
+    <Control ControlPath="root" UniqueName="groupBox3" Text="全域設定" />
+    <Control ControlPath="root\groupBox3\tableLayoutPanel1" UniqueName="label8" Text="設定" />
+    <Control ControlPath="root\groupBox3\tableLayoutPanel1" UniqueName="label11" Text="面板不透明度 (%)" />
+    <Control ControlPath="root\groupBox3\tableLayoutPanel1" UniqueName="label12" Text="面板 A" />
+    <Control ControlPath="root\groupBox3\tableLayoutPanel1" UniqueName="label13" Text="面板 B" />
+    <Control ControlPath="root\groupBox3\tableLayoutPanel1" UniqueName="label10" Text="顯示縮放比例" />
+    <Control ControlPath="root\groupBox3\tableLayoutPanel1" UniqueName="label14" Text="永遠在最上層" />
+    <Control ControlPath="root\groupBox3\tableLayoutPanel1" UniqueName="label15" Text="啟用滑鼠穿透" />
+    <Control ControlPath="root\groupBox3\tableLayoutPanel1" UniqueName="label16" Text="顯示" />
+    <Control ControlPath="root" UniqueName="groupBox2" Text="計時器個別音效／備註／色彩" />
+    <Control ControlPath="root\groupBox2" UniqueName="label7" Text="自訂計時器開始音效" />
+    <Control ControlPath="root\groupBox2" UniqueName="label6" Text="自訂提示文字" />
+    <Control ControlPath="root\groupBox2" UniqueName="label5" Text="自訂警告音效" />
+</ControlText>

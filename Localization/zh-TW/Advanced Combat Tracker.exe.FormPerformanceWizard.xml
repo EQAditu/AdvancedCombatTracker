@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ControlText Form="FormPerformanceWizard">
+    <Control ControlPath="root\tc1" UniqueName="tabPage1" Text="步驟 1 " />
+    <Control ControlPath="root\tc1\tabPage1" UniqueName="btnCancel1" Text="取消" />
+    <Control ControlPath="root\tc1\tabPage1" UniqueName="button2" Text="&lt; 上一步" />
+    <Control ControlPath="root\tc1\tabPage1" UniqueName="btnTab1Next" Text="下一步 &gt;" />
+    <Control ControlPath="root\tc1\tabPage1" UniqueName="label1" Text="這個精靈的用途，是讓你方便調整會影響 ACT CPU 使用量的設定。每個段落都會詳細說明一項設定，讓你更容易在功能與效能之間取得平衡。&#xA;&#xA;附註：啟用中的自訂觸發器數量，會直接影響一般解析的速度（CPU 使用量）。" />
+    <Control ControlPath="root\tc1" UniqueName="tabPage2" Text="步驟 2 " />
+    <Control ControlPath="root\tc1\tabPage2" UniqueName="label21" Text="這會變更專門用來解析自訂觸發器的執行緒數。設為 0 時，自訂觸發器會在原本的解析執行緒中處理。如果因為自訂觸發器太多，一般日誌解析跟不上，請調到 1 以上。這個值不應超過「CPU 核心數減去遊戲能吃滿的核心數」。&#xA;&#xA;例如在 4 核心 CPU 上玩 EQ2，這個值不應超過 3；如果 EQ2 開啟了多核心支援，設 2 比較保險。如果是雙核心 CPU，設 0～1 最能避免 ACT 拖慢 EQ2。&#xA;&#xA;（可以在「選項 - 其他」頁面的日誌檔區段，查看自訂觸發器解析是否落後。）" />
+    <Control ControlPath="root\tc1\tabPage2" UniqueName="label16" Text="自訂觸發器解析最多可額外使用的執行緒數： " />
+    <Control ControlPath="root\tc1\tabPage2" UniqueName="btnCancel2" Text="取消" />
+    <Control ControlPath="root\tc1\tabPage2" UniqueName="btnTab2Back" Text="&lt; 上一步" />
+    <Control ControlPath="root\tc1\tabPage2" UniqueName="btnTab2Next" Text="下一步 &gt;" />
+    <Control ControlPath="root\tc1\tabPage2" UniqueName="label2" Text="這個設定會變更一般日誌解析的優先權。每個程式都有優先權，預設通常是「一般」，優先權決定目前工作能分到多少 CPU 時間。設為「最低（閒置）」時，日誌解析只會使用其他程式沒用到的 CPU 時間。&#xA;&#xA;要讓這個設定生效，必須重新啟動 ACT，或關閉後重新開啟目前的日誌。" />
+    <Control ControlPath="root\tc1\tabPage2" UniqueName="lblLogPriority" Text="一般日誌解析的 CPU 優先權：" />
+    <Control ControlPath="root\tc1" UniqueName="tabPage3" Text="步驟 3 " />
+    <Control ControlPath="root\tc1\tabPage3" UniqueName="btnCancel3" Text="取消" />
+    <Control ControlPath="root\tc1\tabPage3" UniqueName="btnTab3Back" Text="&lt; 上一步" />
+    <Control ControlPath="root\tc1\tabPage3" UniqueName="btnTab3Next" Text="下一步 &gt;" />
+    <Control ControlPath="root\tc1\tabPage3" UniqueName="label3" Text="每個區域分支的第一筆戰鬥，可以是一個「All」項目，它會合併該區域其他戰鬥的所有資料。在該區域持續戰鬥時，All 項目會即時更新。All 戰鬥項目的內容，等同於把該區域所有戰鬥合併後的結果。&#xA;&#xA;與預設選項相比，停用這個選項可減少略多於 10% 的記憶體與 CPU 使用量。" />
+    <Control ControlPath="root\tc1\tabPage3" UniqueName="cbZoneAllListing" Text="建立一個「All」總計戰鬥，包含同一區域內所有個別戰鬥的資料。（不追溯既有資料）" />
+    <Control ControlPath="root\tc1" UniqueName="tabPage4" Text="步驟 4 " />
+    <Control ControlPath="root\tc1\tabPage4" UniqueName="btnCancel4" Text="取消" />
+    <Control ControlPath="root\tc1\tabPage4" UniqueName="btnTab4Back" Text="&lt; 上一步" />
+    <Control ControlPath="root\tc1\tabPage4" UniqueName="btnTab4Next" Text="下一步 &gt;" />
+    <Control ControlPath="root\tc1\tabPage4" UniqueName="label4" Text="勾選後，每個戰鬥單位底下只有標示 (Ref)（參考）的傷害類型項目會完整建立。例如「Melee (Out)」不會再分別顯示 All、crush、slash，只會顯示合併 crush/slash 的 All。因為有 (Ref) 標記，crush 和 slash 仍可在「All Outgoing (Ref)」底下找到。&#xA;&#xA;與預設設定相比，啟用這個選項可減少略少於 10% 的 CPU 使用量，以及略多於 10% 的記憶體使用量。不勾選時，所有項目都會依邏輯分類完整建立。" />
+    <Control ControlPath="root\tc1\tabPage4" UniqueName="cbRestrictToAll" Text="除了標示 (Ref) 的分類外，傷害類型分類只建立「All」項目。" />
+    <Control ControlPath="root\tc1" UniqueName="tabPage5" Text="步驟 5 " />
+    <Control ControlPath="root\tc1\tabPage5" UniqueName="btnCancel5" Text="取消" />
+    <Control ControlPath="root\tc1\tabPage5" UniqueName="btnTab5Back" Text="&lt; 上一步" />
+    <Control ControlPath="root\tc1\tabPage5" UniqueName="btnTab5Next" Text="下一步 &gt;" />
+    <Control ControlPath="root\tc1\tabPage5" UniqueName="label6" Text="這些設定會變更畫面更新新資訊的頻率。主畫面表格更新時，圖表也可能以相同頻率更新。間隔越短，ACT 用來更新計算的 CPU 時間就越多。&#xA;&#xA;如果 ACT 已最小化，或勾選了「停用表格自動更新」，無論這些設定為何，主畫面表格／圖表都不會更新。如果沒有開啟迷你統計視窗，變更迷你統計的設定不會影響 CPU 使用量（因為它不會更新）。" />
+    <Control ControlPath="root\tc1\tabPage5" UniqueName="label23" Text="秒。" />
+    <Control ControlPath="root\tc1\tabPage5" UniqueName="label22" Text="迷你統計視窗更新間隔：" />
+    <Control ControlPath="root\tc1\tabPage5" UniqueName="label5" Text="每 N 秒更新表格。" />
+    <Control ControlPath="root\tc1" UniqueName="tabPage6" Text="步驟 6 " />
+    <Control ControlPath="root\tc1\tabPage6" UniqueName="btnCancel6" Text="取消" />
+    <Control ControlPath="root\tc1\tabPage6" UniqueName="btnTab6Back" Text="&lt; 上一步" />
+    <Control ControlPath="root\tc1\tabPage6" UniqueName="btnTab6Next" Text="下一步 &gt;" />
+    <Control ControlPath="root\tc1\tabPage6" UniqueName="label7" Text="這會變更主要戰鬥圖表的產生方式。&#xA;- 簡易模式只顯示一張長條圖，呈現目前排序欄位的各個數值。不是每個欄位都能顯示長條圖，但產生時一律只花很少的 CPU 時間。&#xA;- 進階模式會顯示每個人分時段的 DPS 趨勢折線圖。計算時間比整場戰鬥的 DPS 多很多。" />
+    <Control ControlPath="root\tc1\tabPage6" UniqueName="rbGraphSimple" Text="簡易長條圖，依目前的排序顯示。" />
+    <Control ControlPath="root\tc1\tabPage6" UniqueName="rbGraphAdv" Text="進階 DPS 時間曲線圖（較耗 CPU）" />
+    <Control ControlPath="root\tc1" UniqueName="tabPage7" Text="步驟 7 " />
+    <Control ControlPath="root\tc1\tabPage7" UniqueName="btnCancel7" Text="取消" />
+    <Control ControlPath="root\tc1\tabPage7" UniqueName="btnTab7Back" Text="&lt; 上一步" />
+    <Control ControlPath="root\tc1\tabPage7" UniqueName="btnTab7Next" Text="下一步 &gt;" />
+    <Control ControlPath="root\tc1\tabPage7" UniqueName="label8" Text="這個設定會變更 DPS 趨勢圖（進階戰鬥圖表與戰鬥單位圖表）產生時的優先權。每個程式都有優先權，預設通常是「一般」，優先權決定目前工作能分到多少 CPU 時間。設為「最低（閒置）」時，產生圖表只會使用其他程式沒用到的 CPU 時間；如果 EQ2 正在執行，幾乎分不到時間。「一般」優先權會讓 ACT 和其他工作（例如 EQ2）分到相同的 CPU 時間。&#xA;&#xA;「高於一般」（不建議搭配進階戰鬥圖表）會讓產生圖表的優先權高於大部分程式，可能讓 EQ2 明顯卡頓或短暫停頓。產生圖表時，ACT 的介面也可能沒有回應。&#xA;&#xA;這個設定也會影響 EQ2 偽 HTML（以及自動 ODBC）匯出。如果發現 HTML 匯出在下一場戰鬥結束、需要再次匯出前還沒完成，可以考慮調高這個設定。" />
+    <Control ControlPath="root\tc1\tabPage7" UniqueName="label11" Text="產生圖表的 CPU 優先權：" />
+    <Control ControlPath="root\tc1" UniqueName="tabPage9" Text="步驟 8" />
+    <Control ControlPath="root\tc1\tabPage9" UniqueName="btnCancel8" Text="取消" />
+    <Control ControlPath="root\tc1\tabPage9" UniqueName="btnTab8Back" Text="&lt; 上一步" />
+    <Control ControlPath="root\tc1\tabPage9" UniqueName="btnTab8Next" Text="下一步 &gt;" />
+    <Control ControlPath="root\tc1\tabPage9" UniqueName="cbRecordLogs" Text="解析時記錄所有日誌行。（右鍵選單「檢視日誌」功能）" />
+    <Control ControlPath="root\tc1\tabPage9" UniqueName="label20" Text="勾選後，ACT 會記錄戰鬥期間出現的所有日誌行。之後可以在戰鬥上按右鍵，選擇「檢視日誌」來瀏覽或搜尋。&#xA;&#xA;與預設設定相比，停用這個選項可減少略少於 45% 的記憶體使用量。匯出的 ACT 檔案會保留這些已記錄的日誌。" />
+    <Control ControlPath="root\tc1" UniqueName="tabPage8" Text="完成 " />
+    <Control ControlPath="root\tc1\tabPage8" UniqueName="lblS8A" Text="之後" />
+    <Control ControlPath="root\tc1\tabPage8" UniqueName="lblS8B" Text="之前" />
+    <Control ControlPath="root\tc1\tabPage8" UniqueName="label25" Text="步驟 8：記錄戰鬥日誌" />
+    <Control ControlPath="root\tc1\tabPage8" UniqueName="lblS7A" Text="之後" />
+    <Control ControlPath="root\tc1\tabPage8" UniqueName="lblS6A" Text="之後" />
+    <Control ControlPath="root\tc1\tabPage8" UniqueName="lblS5A" Text="之後" />
+    <Control ControlPath="root\tc1\tabPage8" UniqueName="lblS4A" Text="之後" />
+    <Control ControlPath="root\tc1\tabPage8" UniqueName="lblS3A" Text="之後" />
+    <Control ControlPath="root\tc1\tabPage8" UniqueName="lblS2A" Text="之後" />
+    <Control ControlPath="root\tc1\tabPage8" UniqueName="label12" Text="之後" />
+    <Control ControlPath="root\tc1\tabPage8" UniqueName="lblS7B" Text="之前" />
+    <Control ControlPath="root\tc1\tabPage8" UniqueName="lblS6B" Text="之前" />
+    <Control ControlPath="root\tc1\tabPage8" UniqueName="lblS5B" Text="之前" />
+    <Control ControlPath="root\tc1\tabPage8" UniqueName="lblS4B" Text="之前" />
+    <Control ControlPath="root\tc1\tabPage8" UniqueName="lblS3B" Text="之前" />
+    <Control ControlPath="root\tc1\tabPage8" UniqueName="lblS2B" Text="之前" />
+    <Control ControlPath="root\tc1\tabPage8" UniqueName="label10" Text="之前" />
+    <Control ControlPath="root\tc1\tabPage8" UniqueName="label19" Text="步驟 7：圖表／HTML 優先權" />
+    <Control ControlPath="root\tc1\tabPage8" UniqueName="label18" Text="步驟 6：主要戰鬥圖表" />
+    <Control ControlPath="root\tc1\tabPage8" UniqueName="label17" Text="步驟 5：表格資料更新" />
+    <Control ControlPath="root\tc1\tabPage8" UniqueName="label15" Text="步驟 4：只建立 All (Ref)" />
+    <Control ControlPath="root\tc1\tabPage8" UniqueName="label14" Text="步驟 3：建立「All」總計戰鬥" />
+    <Control ControlPath="root\tc1\tabPage8" UniqueName="label13" Text="步驟 2：日誌解析" />
+    <Control ControlPath="root\tc1\tabPage8" UniqueName="label9" Text="步驟 1： " />
+    <Control ControlPath="root\tc1\tabPage8" UniqueName="btnOk" Text="確定" />
+    <Control ControlPath="root\tc1\tabPage8" UniqueName="btnCancel" Text="取消" />
+    <Control ControlPath="root\tc1\tabPage8" UniqueName="button5" Text="下一步 &gt;" />
+    <Control ControlPath="root\tc1\tabPage8" UniqueName="btnTab9Back" Text="&lt; 上一步" />
+</ControlText>

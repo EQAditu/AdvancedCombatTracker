@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ControlText Form="FormExportFormat">
+    <Control ControlPath="root" UniqueName="groupBox4" Text="格式範例" />
+    <Control ControlPath="root" UniqueName="groupBox3" Text="格式元素說明" />
+    <Control ControlPath="root\groupBox3" UniqueName="lblElementDescription" Text="尚未選擇元素" />
+    <Control ControlPath="root" UniqueName="groupBox2" Text="可用的格式元素" />
+    <Control ControlPath="root" UniqueName="groupBox1" Text="格式字串" />
+    <Control ControlPath="root\groupBox1" UniqueName="label1" Text="戰鬥單位排序依據：" />
+    <Control ControlPath="root\groupBox1" UniqueName="btnAddTextPreset" Text="新增文字格式預設" />
+    <Control ControlPath="root\groupBox1" UniqueName="cbPrefixAllied" Text="加上隊友統計前綴" />
+    <Control ControlPath="root\groupBox1" UniqueName="cbAlliesOnly" Text="只匯出隊友" />
+    <Control ControlPath="root\groupBox1" UniqueName="groupBox6" Text="隊友格式" />
+    <Control ControlPath="root\groupBox1\groupBox6" UniqueName="btnEditAllyString" Text="直接編輯" />
+    <Control ControlPath="root\groupBox1\groupBox6" UniqueName="btnAppendAllies" Text="附加" />
+    <Control ControlPath="root\groupBox1\groupBox6" UniqueName="btnRemoveAllies" Text="移除" />
+    <Control ControlPath="root\groupBox1" UniqueName="groupBox5" Text="每個戰鬥單位的格式" />
+    <Control ControlPath="root\groupBox1\groupBox5" UniqueName="btnEditCombatantString" Text="直接編輯" />
+    <Control ControlPath="root\groupBox1\groupBox5" UniqueName="btnAppend" Text="附加" />
+    <Control ControlPath="root\groupBox1\groupBox5" UniqueName="btnRemove" Text="移除" />
+</ControlText>

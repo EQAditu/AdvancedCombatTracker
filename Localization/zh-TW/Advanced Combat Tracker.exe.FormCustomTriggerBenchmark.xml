@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ControlText Form="FormCustomTriggerBenchmark">
+    <Control ControlPath="root" UniqueName="btnDoBenchmark" Text="執行效能測試" />
+    <Control ControlPath="root" UniqueName="groupBox2" Text="自訂觸發器清單" />
+    <Control ControlPath="root" UniqueName="groupBox1" Text="選擇一場含有日誌文字的戰鬥來測試效能..." />
+</ControlText>

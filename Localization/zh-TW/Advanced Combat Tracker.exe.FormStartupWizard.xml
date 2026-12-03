@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ControlText Form="FormStartupWizard">
+    <Control ControlPath="root" UniqueName="btnClose" Text="關閉" />
+    <Control ControlPath="root" UniqueName="btnBack" Text="&lt; 上一步" />
+    <Control ControlPath="root" UniqueName="btnNext" Text="下一步 &gt;" />
+    <Control ControlPath="root\tabControl1" UniqueName="tabPage1" Text="開始" />
+    <Control ControlPath="root\tabControl1\tabPage1" UniqueName="label1" Text="這個精靈會協助你選擇解析插件、設定更新，以及選擇日誌檔。" />
+    <Control ControlPath="root\tabControl1" UniqueName="tabPage4" Text="解析插件" />
+    <Control ControlPath="root\tabControl1\tabPage4" UniqueName="label8" Text="請務必選擇你正在玩的遊戲對應的插件。（以紅色粗體標示）" />
+    <Control ControlPath="root\tabControl1\tabPage4" UniqueName="label7" Text="ACT 本身沒有解析遊戲日誌檔的能力，必須使用外部插件來解析不同遊戲的日誌檔。請在下拉清單中選擇插件，再按對應的按鈕啟用。一次不要啟用超過一個解析插件。" />
+    <Control ControlPath="root\tabControl1\tabPage4" UniqueName="btnUsePlugin" Text="下載／啟用插件" />
+    <Control ControlPath="root\tabControl1" UniqueName="tabPage2" Text="日誌檔" />
+    <Control ControlPath="root\tabControl1\tabPage2" UniqueName="label3" Text="每次切換角色時，ACT 都能偵測到使用中的日誌檔改變，並自動切換過去。" />
+    <Control ControlPath="root\tabControl1\tabPage2" UniqueName="cbAutoLogSwitch" Text="自動載入最近變更的日誌檔。" />
+    <Control ControlPath="root\tabControl1" UniqueName="tabPage3" Text="啟動設定" />
+    <Control ControlPath="root\tabControl1\tabPage3" UniqueName="label6" Text="啟動、結束或切換角色時，如果上一個開啟的日誌檔超過列出的大小，ACT 會嘗試將它重新命名。這可能需要系統管理員權限，而且對正在寫入中的檔案無效。&#xA;&#xA;這個動作只是為了方便匯入舊檔案或用文字編輯器開啟，變更這個設定不會影響即時效能。" />
+    <Control ControlPath="root\tabControl1\tabPage3" UniqueName="label5" Text="MB。（0 代表停用）" />
+    <Control ControlPath="root\tabControl1\tabPage3" UniqueName="label4" Text="嘗試每隔多少分割日誌檔：" />
+    <Control ControlPath="root\tabControl1\tabPage3" UniqueName="label2" Text="啟用後，ACT 和部分插件每次啟動時都會檢查是否有新版本。建議啟用，以便隨時取得修正與新功能。（需要網路連線）" />
+    <Control ControlPath="root\tabControl1\tabPage3" UniqueName="cbAutoVerCheck" Text="自動檢查版本" />
+    <Control ControlPath="root\tabControl1" UniqueName="tabPage5" Text="色彩／主題" />
+    <Control ControlPath="root\tabControl1\tabPage5" UniqueName="btnApplyDark2" Text="套用深色範例色彩 2" />
+    <Control ControlPath="root\tabControl1\tabPage5" UniqueName="btnApplyDark" Text="套用深色範例色彩" />
+    <Control ControlPath="root\tabControl1\tabPage5" UniqueName="btnResetColors" Text="重設所有色彩" />
+    <Control ControlPath="root\tabControl1\tabPage5" UniqueName="label9" Text="Microsoft WinForms 沒有提供個別程式的主題設定，不過你可以覆寫部分色彩。可調整的色彩在「選項」分頁的「色彩與字型設定」→「主要使用者介面」頁面。你也可以讓 ACT 清除所有自訂設定，或套用範例色彩，讓畫面變成較深色的主題。&#xA;&#xA;某些控制項的部分區域無法重新上色，會一直使用系統定義的色彩。&#xA;&#xA;部分色彩變更可能要重新啟動 ACT 後才會正確顯示。" />
+</ControlText>

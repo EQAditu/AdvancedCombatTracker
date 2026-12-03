@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ControlText Form="FormAlliesEdit">
+    <Control ControlPath="root\tableLayoutPanel1" UniqueName="btnOK" Text="確定" />
+    <Control ControlPath="root\tableLayoutPanel1" UniqueName="btnCancel" Text="取消" />
+</ControlText>

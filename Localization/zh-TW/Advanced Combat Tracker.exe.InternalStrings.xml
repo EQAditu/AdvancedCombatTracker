@@ -1,0 +1,873 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!-- Traditional Chinese (Taiwan). Only translated keys are listed; data/parsing terms stay English on purpose (see README.md). -->
+<InternalStrings>
+	<string key="btnFeedbackSubmit-Text2" value="請重新啟動後再送出更多意見。" />
+	<string key="contextMenu-gridAppend" value="附加「, {0}」" />
+	<string key="contextMenu-gridAppendLine" value="附加「&lt;換行&gt;&#xA;{0}」" />
+	<string key="contextMenu-gridCopy" value="複製「{0}」" />
+	<!--exportFormattingDesc-critheal% -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-critheal%" value="治療暴擊的百分比。" />
+	<!--exportFormattingDesc-critheals -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-critheals" value="治療暴擊的次數。" />
+	<!--exportFormattingDesc-crithit% -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-crithit%" value="傷害攻擊暴擊的百分比。" />
+	<!--exportFormattingDesc-crithits -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-crithits" value="傷害攻擊暴擊的次數。" />
+	<!--exportFormattingDesc-cures -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-cures" value="這個戰鬥單位淨化或驅散的總次數" />
+	<string key="exportFormattingDesc-custom" value="附加前，請先在上方的文字方塊輸入自訂文字。" />
+	<!--exportFormattingDesc-damage -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-damage" value="對其他戰鬥單位造成的傷害量，包含自動攻擊、魔法、技能等。" />
+	<!--exportFormattingDesc-damage% -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-damage%" value="這個值代表本場戰鬥中，在所有隊友造成的總傷害裡所佔的百分比。" />
+	<!--exportFormattingDesc-damagetaken -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-damagetaken" value="這個戰鬥單位承受的總傷害量。" />
+	<!--exportFormattingDesc-deaths -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-deaths" value="這個角色被其他人擊倒的總次數。" />
+	<!--exportFormattingDesc-dps -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-dps" value="戰鬥單位的總傷害除以其個人持續時間，格式為 12.34" />
+	<!--exportFormattingDesc-DPS -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-DPS" value="戰鬥單位的總傷害除以其個人持續時間，格式為 12" />
+	<!--exportFormattingDesc-duration -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-duration" value="戰鬥單位或戰鬥的持續時間，顯示為 mm:ss" />
+	<!--exportFormattingDesc-DURATION -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-DURATION" value="戰鬥單位或戰鬥的持續時間，以整數秒顯示。" />
+	<!--exportFormattingDesc-extdps -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-extdps" value="戰鬥單位的總傷害除以整場戰鬥的持續時間，格式為 12.34 -- 比 DPS 更常用" />
+	<!--exportFormattingDesc-EXTDPS -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-EXTDPS" value="戰鬥單位的總傷害除以整場戰鬥的持續時間，格式為 12 -- 比 DPS 更常用" />
+	<!--exportFormattingDesc-exthps -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-exthps" value="戰鬥單位的總治療量除以整場戰鬥的持續時間，格式為 12.34" />
+	<!--exportFormattingDesc-EXTHPS -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-EXTHPS" value="戰鬥單位的總治療量除以整場戰鬥的持續時間，格式為 12" />
+	<!--exportFormattingDesc-healed -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-healed" value="這個戰鬥單位發出的所有治療、護盾等效果的數值總和。" />
+	<!--exportFormattingDesc-healed% -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-healed%" value="這個值代表本場戰鬥中，在所有隊友治療量裡所佔的百分比。" />
+	<!--exportFormattingDesc-heals -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-heals" value="這個戰鬥單位的治療總次數。" />
+	<!--exportFormattingDesc-healstaken -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-healstaken" value="這個戰鬥單位受到的總治療量。" />
+	<!--exportFormattingDesc-hitfailed -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-hitfailed" value="未命中以外的各種攻擊失敗，包含抵抗、反射、格擋、閃避等。" />
+	<!--exportFormattingDesc-hits -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-hits" value="造成傷害的攻擊次數，例如一次成功造成傷害的魔法。" />
+	<!--exportFormattingDesc-kills -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-kills" value="這個角色完成最後一擊的總次數。" />
+	<!--exportFormattingDesc-maxheal -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-maxheal" value="單次最高治療量，格式為 [戰鬥單位-]技能名稱-治療量" />
+	<!--exportFormattingDesc-MAXHEAL -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-MAXHEAL" value="單次最高治療量，格式為 [戰鬥單位-]治療量" />
+	<!--exportFormattingDesc-maxhealward -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-maxhealward" value="單次最高治療／護盾量，格式為 [戰鬥單位-]技能名稱-治療量" />
+	<!--exportFormattingDesc-MAXHEALWARD -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-MAXHEALWARD" value="單次最高治療／護盾量，格式為 [戰鬥單位-]治療量" />
+	<!--exportFormattingDesc-maxhit -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-maxhit" value="單次最高傷害，格式為 [戰鬥單位-]技能名稱-傷害量" />
+	<!--exportFormattingDesc-MAXHIT -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-MAXHIT" value="單次最高傷害，格式為 [戰鬥單位-]傷害量" />
+	<!--exportFormattingDesc-misses -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-misses" value="產生未命中訊息的自動攻擊或技能次數。" />
+	<!--exportFormattingDesc-name -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-name" value="戰鬥單位的名稱。" />
+	<!--exportFormattingDesc-NAME -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-NAME" value="戰鬥單位的名稱，依冒號後的數字縮短，例如：&quot;NAME:5&quot;" />
+	<!--exportFormattingDesc-NAME10 -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-NAME10" value="戰鬥單位的名稱，最多顯示 10 個字元。" />
+	<!--exportFormattingDesc-NAME11 -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-NAME11" value="戰鬥單位的名稱，最多顯示 11 個字元。" />
+	<!--exportFormattingDesc-NAME12 -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-NAME12" value="戰鬥單位的名稱，最多顯示 12 個字元。" />
+	<!--exportFormattingDesc-NAME13 -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-NAME13" value="戰鬥單位的名稱，最多顯示 13 個字元。" />
+	<!--exportFormattingDesc-NAME14 -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-NAME14" value="戰鬥單位的名稱，最多顯示 14 個字元。" />
+	<!--exportFormattingDesc-NAME15 -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-NAME15" value="戰鬥單位的名稱，最多顯示 15 個字元。" />
+	<!--exportFormattingDesc-NAME3 -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-NAME3" value="戰鬥單位的名稱，最多顯示 3 個字元。" />
+	<!--exportFormattingDesc-NAME4 -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-NAME4" value="戰鬥單位的名稱，最多顯示 4 個字元。" />
+	<!--exportFormattingDesc-NAME5 -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-NAME5" value="戰鬥單位的名稱，最多顯示 5 個字元。" />
+	<!--exportFormattingDesc-NAME6 -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-NAME6" value="戰鬥單位的名稱，最多顯示 6 個字元。" />
+	<!--exportFormattingDesc-NAME7 -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-NAME7" value="戰鬥單位的名稱，最多顯示 7 個字元。" />
+	<!--exportFormattingDesc-NAME8 -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-NAME8" value="戰鬥單位的名稱，最多顯示 8 個字元。" />
+	<!--exportFormattingDesc-NAME9 -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-NAME9" value="戰鬥單位的名稱，最多顯示 9 個字元。" />
+	<!--exportFormattingDesc-newline -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-newline" value="這個元素之後的格式會換到新的一行。" />
+	<!--exportFormattingDesc-powerdrain -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-powerdrain" value="這個戰鬥單位從其他人身上吸取的能量。" />
+	<!--exportFormattingDesc-powerheal -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-powerheal" value="這個戰鬥單位為其他人恢復的能量。" />
+	<!--exportFormattingDesc-swings -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-swings" value="攻擊嘗試的次數，包含所有自動攻擊或技能，也包含被抵抗而沒有造成傷害的技能。" />
+	<!--exportFormattingDesc-tab -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-tab" value="這個元素之後的格式會以相對欄位方式排列。（格式範例無法正確顯示這個效果）" />
+	<!--exportFormattingDesc-threatdelta -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-threatdelta" value="以零為基準的直接仇恨輸出量。" />
+	<!--exportFormattingDesc-threatstr -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-threatstr" value="直接仇恨輸出的增加／減少量。" />
+	<!--exportFormattingDesc-title -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-title" value="已結束戰鬥的標題。只能用在隊友格式中。" />
+	<!--exportFormattingDesc-tohit -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-tohit" value="命中次數佔攻擊次數的百分比，格式為 12.34" />
+	<!--exportFormattingDesc-TOHIT -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingDesc-TOHIT" value="命中次數佔攻擊次數的百分比，格式為 12" />
+	<!--exportFormattingLabel-critheal% -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-critheal%" value="治療暴擊率" />
+	<!--exportFormattingLabel-critheals -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-critheals" value="治療暴擊次數" />
+	<!--exportFormattingLabel-crithit% -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-crithit%" value="暴擊率" />
+	<!--exportFormattingLabel-crithits -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-crithits" value="暴擊次數" />
+	<!--exportFormattingLabel-cures -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-cures" value="淨化或驅散次數" />
+	<string key="exportFormattingLabel-custom" value="自訂文字" />
+	<!--exportFormattingLabel-damage -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-damage" value="傷害" />
+	<!--exportFormattingLabel-damage% -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-damage%" value="傷害 %" />
+	<!--exportFormattingLabel-damagetaken -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-damagetaken" value="承受傷害" />
+	<!--exportFormattingLabel-deaths -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-deaths" value="死亡次數" />
+	<!--exportFormattingLabel-DPS -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-DPS" value="簡短 DPS" />
+	<!--exportFormattingLabel-duration -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-duration" value="持續時間" />
+	<!--exportFormattingLabel-DURATION -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-DURATION" value="簡短持續時間" />
+	<!--exportFormattingLabel-extdps -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-extdps" value="戰鬥 DPS" />
+	<!--exportFormattingLabel-EXTDPS -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-EXTDPS" value="簡短戰鬥 DPS" />
+	<!--exportFormattingLabel-exthps -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-exthps" value="戰鬥 HPS" />
+	<!--exportFormattingLabel-EXTHPS -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-EXTHPS" value="簡短戰鬥 HPS" />
+	<!--exportFormattingLabel-healed -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-healed" value="治療量" />
+	<!--exportFormattingLabel-healed% -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-healed%" value="治療量 %" />
+	<!--exportFormattingLabel-heals -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-heals" value="治療次數" />
+	<!--exportFormattingLabel-healstaken -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-healstaken" value="受到治療" />
+	<!--exportFormattingLabel-hitfailed -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-hitfailed" value="其他迴避" />
+	<!--exportFormattingLabel-hits -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-hits" value="命中次數" />
+	<!--exportFormattingLabel-kills -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-kills" value="最後一擊次數" />
+	<!--exportFormattingLabel-maxheal -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-maxheal" value="最高治療" />
+	<!--exportFormattingLabel-MAXHEAL -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-MAXHEAL" value="簡短最高治療" />
+	<!--exportFormattingLabel-maxhealward -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-maxhealward" value="最高治療／護盾" />
+	<!--exportFormattingLabel-MAXHEALWARD -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-MAXHEALWARD" value="簡短最高治療／護盾" />
+	<!--exportFormattingLabel-maxhit -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-maxhit" value="最高傷害" />
+	<!--exportFormattingLabel-MAXHIT -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-MAXHIT" value="簡短最高傷害" />
+	<!--exportFormattingLabel-misses -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-misses" value="未命中次數" />
+	<!--exportFormattingLabel-name -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-name" value="名稱" />
+	<!--exportFormattingLabel-NAME -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-NAME" value="簡短名稱" />
+	<!--exportFormattingLabel-NAME10 -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-NAME10" value="名稱（10 字元）" />
+	<!--exportFormattingLabel-NAME11 -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-NAME11" value="名稱（11 字元）" />
+	<!--exportFormattingLabel-NAME12 -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-NAME12" value="名稱（12 字元）" />
+	<!--exportFormattingLabel-NAME13 -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-NAME13" value="名稱（13 字元）" />
+	<!--exportFormattingLabel-NAME14 -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-NAME14" value="名稱（14 字元）" />
+	<!--exportFormattingLabel-NAME15 -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-NAME15" value="名稱（15 字元）" />
+	<!--exportFormattingLabel-NAME3 -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-NAME3" value="名稱（3 字元）" />
+	<!--exportFormattingLabel-NAME4 -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-NAME4" value="名稱（4 字元）" />
+	<!--exportFormattingLabel-NAME5 -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-NAME5" value="名稱（5 字元）" />
+	<!--exportFormattingLabel-NAME6 -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-NAME6" value="名稱（6 字元）" />
+	<!--exportFormattingLabel-NAME7 -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-NAME7" value="名稱（7 字元）" />
+	<!--exportFormattingLabel-NAME8 -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-NAME8" value="名稱（8 字元）" />
+	<!--exportFormattingLabel-NAME9 -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-NAME9" value="名稱（9 字元）" />
+	<!--exportFormattingLabel-newline -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-newline" value="換行" />
+	<!--exportFormattingLabel-powerdrain -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-powerdrain" value="能量吸取" />
+	<!--exportFormattingLabel-powerheal -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-powerheal" value="能量恢復" />
+	<!--exportFormattingLabel-swings -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-swings" value="攻擊次數" />
+	<!--exportFormattingLabel-tab -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-tab" value="定位字元" />
+	<!--exportFormattingLabel-threatdelta -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-threatdelta" value="仇恨差值" />
+	<!--exportFormattingLabel-threatstr -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-threatstr" value="仇恨增加／減少" />
+	<!--exportFormattingLabel-title -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-title" value="戰鬥標題" />
+	<!--exportFormattingLabel-tohit -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-tohit" value="命中率 %" />
+	<!--exportFormattingLabel-TOHIT -> DEPRECATED: Only old plugins use this.-->
+	<string key="exportFormattingLabel-TOHIT" value="簡短命中率 %" />
+	<string key="fileDialogFilter-actExport" value="ACT 二進位檔 (*.act)|*.act" />
+	<string key="fileDialogFilter-exportHtml" value="HTML 檔 (*.html)|*.html" />
+	<string key="fileDialogFilter-gameLogs" value="遊戲日誌檔|{0}|文字檔 (*.txt)|*.txt|日誌檔 (*.log)|*.log|所有檔案 (*.*)|*.*" />
+	<string key="fileDialogFilter-plugins" value="所有插件類型|*.exe;*.dll;*.cs;*.vb;|動態連結程式庫 (*.dll)|*.dll|C# 原始碼檔 (*.cs)|*.cs|Visual Basic.NET 原始碼檔 (*.vb)|*.vb" />
+	<string key="fileDialogFilter-saveGraph" value="PNG 圖片 (*.png)|*.png" />
+	<string key="fileDialogFilter-saveTableImage" value="PNG 圖片 (*.png)|*.png" />
+	<string key="fileDialogFilter-triggerSound" value="WAV 音效檔 (*.wav)|*.wav" />
+	<string key="fileDialogFilter-xml" value="XML 檔 (*.xml)|*.xml" />
+	<string key="fileDialogTitle-actExport" value="將戰鬥匯出為資料檔" />
+	<string key="fileDialogTitle-exportHtml" value="將戰鬥匯出為 HTML" />
+	<!--fileDialogTitle-importHistoryNoLogMatch -> Date range (to)-->
+	<string key="fileDialogTitle-importHistoryNoLogMatch" value="開啟包含 {0} {1} 到 {2} {3} 的日誌檔" />
+	<string key="fileDialogTitle-importSettingsXml" value="從 XML 匯入設定" />
+	<string key="fileDialogTitle-saveGraph" value="另存圖表..." />
+	<string key="fileDialogTitle-saveScreenshot" value="儲存 ACT 視窗截圖..." />
+	<string key="fileDialogTitle-saveTableImage" value="另存圖表..." />
+	<string key="fileDialogTitle-xmlEncounter" value="將戰鬥匯出為 XML" />
+	<!--graphAdv-toolTip -> sec = second-->
+	<string key="graphAdv-toolTip" value="+{0}（{1} 秒平均）" />
+	<string key="graphAttackTypes-noDataError" value="這種排序方式沒有可用的資料。" />
+	<!--graphCombatant-toolTip -> sec = second-->
+	<string key="graphCombatant-toolTip" value="+{0}（{1:#,0} 秒平均）" />
+	<string key="graphEncText-noDataError" value="表格目前沒有可繪製的資料..." />
+	<string key="graphEncText-noDataSortingError" value="沒有可繪製的相容資料列...&#xA;請改用其他欄位排序表格。" />
+	<string key="helpPanel-btnApplyDark" value="這會套用一組適合偽深色主題的起始色彩。套用後重新啟動 ACT 效果最好。&#xA;&#xA;附註：WinForms 用 Microsoft 提供的功能，永遠不可能把主題做得很好看。" />
+	<string key="helpPanel-btnApplyDark2" value="這會套用一組適合偽深色主題的起始色彩。套用後重新啟動 ACT 效果最好。&#xA;&#xA;附註：WinForms 用 Microsoft 提供的功能，永遠不可能把主題做得很好看。" />
+	<string key="helpPanel-btnExportUIBrowser" value="按下這個按鈕會啟動精靈，讓你把 EQ2 的網頁瀏覽器設成 ACT 的戰鬥索引，也可以選擇解壓一個可收合、節省畫面空間的瀏覽器介面替換檔。" />
+	<string key="helpPanel-btnImportFile" value="要從日誌檔匯入戰鬥，請用選擇器選取開始與結束日期，再選擇要解析的日誌檔。" />
+	<string key="helpPanel-btnOdbcDropTables" value="這會對 ACT 使用的每個資料表執行 DROP 指令，刪除所有資料表資料，並從資料來源移除這些資料表。" />
+	<string key="helpPanel-btnOdbcTestConnection" value="這會嘗試登入連線字串中指定的 ODBC 資料來源。" />
+	<string key="helpPanel-btnOdbcValidateTables" value="這會確認 ODBC 資料來源有必要的資料表，而且資料表有必要的欄位。如果有缺少，ACT 會嘗試建立或修改資料表。必須成功才能進行 SQL 匯出。" />
+	<string key="helpPanel-btnResetAll" value="這會重設子頁面中定義的所有色彩，需要重新啟動 ACT。" />
+	<string key="helpPanel-btnResetColors" value="重設色彩／字型設定後需要重新啟動 ACT。" />
+	<string key="helpPanel-btnResetOdbcHacks" value="這個按鈕會刪除所有 ODBC 修正規則，並換成一組已知適用於各種資料來源的規則，例如 MSSQL、MS Access、Postgres..." />
+	<string key="helpPanel-cbAutoLoadLogs" value="ACT 會每隔幾秒檢查既有的日誌是否有更新，並切換到目前使用中的日誌。（不會自動檢查新檔案）" />
+	<string key="helpPanel-cbBlockisHit" value="勾選時，回報沒有造成任何傷害的命中，仍然算作命中。不勾選時，只有造成傷害的攻擊才算成功。" />
+	<string key="helpPanel-cbCullAll" value="建立新的區域清單時，ACT 會保留列出數量的「All」區域總計戰鬥，清理較舊的部分。" />
+	<string key="helpPanel-cbCullCount" value="戰鬥結束時，一般戰鬥會清理到列出的數量。適用於目前或先前任何區域的戰鬥，但不影響「All」區域總計戰鬥。" />
+	<string key="helpPanel-cbCullCountIgnoreNoAlly" value="沒有隊友、標記為「Encounter」的戰鬥，在計算要清理的舊戰鬥數量時不列入計算。" />
+	<string key="helpPanel-cbCullNoAlly" value="戰鬥結束時，會移除所有標記為「Encounter」的戰鬥（最後一筆除外）。" />
+	<string key="helpPanel-cbCullOther" value="建立新的區域清單時，ACT 會保留前面這麼多個區域的一般戰鬥。" />
+	<string key="helpPanel-cbCullTimer" value="戰鬥結束時，會移除所有超過這個時間限制的戰鬥（「All」區域總計戰鬥除外）。" />
+	<string key="helpPanel-cbCurrentOdbc" value="戰鬥中，ACT 可以每隔幾秒匯出到 ODBC 資料來源中名為 current_table 的暫存資料表。每次匯出時，資料表都會被清空並重新填入目前戰鬥的資料。只有在你和資料來源之間的連線非常快時才建議使用。" />
+	<string key="helpPanel-cbDisableIncrementalCaching" value="這會停用戰鬥表格與迷你統計匯出的新增量快取。只有在即時計算結果和匯入的戰鬥不一致時才使用。" />
+	<string key="helpPanel-cbDoubleBufferLV" value="勾選時，ACT 會嘗試讓主表格只做最少量的重繪。Windows XP 以前的版本通常不支援，可能造成非預期的結果。" />
+	<string key="helpPanel-cbEncSilenceCut" value="啟用時，如果這麼多秒內都沒有記錄到任何敵對動作，就會縮短戰鬥的持續時間。這個設定應該比上方的「結束戰鬥閒置計時」短。這個設定不會讓戰鬥持續時間延長到最後一次敵對動作之後。" />
+	<string key="helpPanel-cbExFile" value="戰鬥結束時，這個選項會匯出一個巨集檔，內容類似剪貼簿匯出。這個檔案匯出不像剪貼簿匯出有 256 字元的限制，但最多只能輸出 16 行。匯出完成後，可以用以下指令顯示結果：&#xA;&#xA;/do_file_commands act-export.txt&#xA;&#xA;你可以建立一個 EQ2 巨集來觸發這個指令。巨集檔匯出會嘗試把資料排成表格，方便閱讀。&#xA;&#xA;事先必須在下方選項設定要顯示到哪個頻道。如果頻道前綴留白，除非「純文字格式」選項在*每一行*前面都加上頻道，否則巨集檔將無法運作。" />
+	<string key="helpPanel-cbExFileColumnAlign" value="啟用時，文字匯出會排成表格，每個儲存格都會補齊到該欄最長項目的長度。建議使用 {NAME10} 這類格式代替 {name}，否則該欄可能會補太多空白。" />
+	<string key="helpPanel-cbExGraph" value="勾選時，HTML 匯出會包含主要戰鬥圖表。" />
+	<string key="helpPanel-cbExHTML" value="EQ2 內建一個以 FireFox 為基礎的網頁瀏覽器，可以在全螢幕時檢視 ACT 匯出的資料。主要戰鬥表格會匯出成 HTML，在 EQ2 的 HTML 視窗中檢視。要開啟 HTML 視窗，請輸入：&quot;/browser&quot;" />
+	<string key="helpPanel-cbExHTMLFTP" value="勾選時，ACT 匯出 EQ2 相容的 HTML 檔後，會嘗試上傳到你指定的 FTP 伺服器。使用前請先測試設定。" />
+	<string key="helpPanel-cbExOdbc" value="這會在戰鬥結束時自動透過 ODBC 進行 SQL 匯出。&#xA;&#xA;要使用這個功能，需要能連線到資料來源的 ODBC 驅動程式，並在連線字串中填入遠端主機資訊。http://connectionstrings.com/ 可以協助你建立特定 SQL 資料來源的連線字串。" />
+	<string key="helpPanel-cbExportBeep" value="勾選時，每次匯出到剪貼簿都會發出系統預設的嗶聲。這可以提示戰鬥已經結束，有新資料可以貼到 EQ2。" />
+	<string key="helpPanel-cbExportDurationWallTime" value="像 duration/DURATION 這類文字匯出，持續時間通常是以「結束時間－開始時間」計算。這個設定讓持續時間的文字匯出在戰鬥中時，以日誌檔的「最後估計時間」作為戰鬥的結束時間。不在戰鬥中時，一律使用戰鬥的結束時間。" />
+	<string key="helpPanel-cbExportFilterSpace" value="勾選時，迷你統計視窗和剪貼簿匯出會排除名字中有空格的戰鬥單位。這會排除大部分怪物，例如「a giant bat」或「King Drayek」，但不會排除「Anguis」或「Frostbite」。" />
+	<string key="helpPanel-cbExText" value="戰鬥結束後，會把這場戰鬥的戰鬥單位摘要匯出到剪貼簿。這些摘要可以按 Ctrl-V 貼到 EQ2，並可在「一般選項」→「純文字格式」→「剪貼簿匯出格式」中自訂。" />
+	<string key="helpPanel-cbFrameBorders" value="這個設定會在 ACT 視窗邊緣加上彩色面板，蓋住分頁控制項固定的灰色邊框。" />
+	<string key="helpPanel-cbGCollectOnClear" value="啟用後，ACT 在清除戰鬥紀錄時會呼叫 GCCollect。這會讓「清除戰鬥紀錄」按鈕花更多時間，也曾發生讓 ACT 完全卡住直到重新啟動的情況。只有在 ACT 長時間使用都不釋放記憶體時才使用。" />
+	<string key="helpPanel-cbGermanMergeNames" value="啟用時，有文法變化的戰鬥單位名稱，例如：ruhiger Wachposten、ruhigen Wachpostens s、ruhigen Wachposten、ruhige Wachposten、ruhigen Wachposten en，都會顯示為同一個戰鬥單位。（以戰鬥中最先出現的名稱為準）" />
+	<string key="helpPanel-cbGExpEnd" value="看到「You gain bonus experience for defeating the encounter!」時，視為戰鬥結束。&#xA;（一秒內出現兩次「You convert experience into achievement experience!」也會觸發。）" />
+	<string key="helpPanel-cbGraphSoloInc" value="不勾選時，單一戰鬥單位的圖表只會顯示輸出傷害的 DPS 線。勾選時，也會產生承受傷害與承受治療的 DPS 線。（產生時會稍微多用一點 CPU 時間）" />
+	<string key="helpPanel-cbHtmlTimers" value="勾選時，ACT 會匯出一個 HTML 頁面，顯示計時器視窗目前的畫面。計時器畫面的尺寸和原本視窗相同，請依需要調整大小。" />
+	<string key="helpPanel-cbIdleEnd" value="如果 N 秒內都沒有觀察到攻擊等戰鬥動作，就視為戰鬥結束。" />
+	<string key="helpPanel-cbIdleTimerEnd" value="這原本是固定的預設行為，現在變成選項：ACT 可以在內部計算閒置秒數，而不必等到日誌出現比最後一次戰鬥動作晚夠久的時間戳記。停用時，ACT 只依時間戳記結束戰鬥；如果沒有解析到新的日誌行，在 EQ2 出現新的日誌時間戳記*之前*，戰鬥可能永遠不會結束。啟用時，計時器也不會嚴格依計時結束戰鬥，而是在（沒有日誌時間戳記的情況下）多等兩秒後才結束。" />
+	<string key="helpPanel-cbKillEnd" value="隊友擊倒其他戰鬥單位時，視為戰鬥結束。" />
+	<string key="helpPanel-cbLcdRoute" value="連線到 ACT Clipboard Sharer 時，使用這個選項會把所有 LCD 資料轉送到已連線電腦鍵盤上的 G15 LCD。這樣即使 ACT 和 EQ2 在不同電腦上執行，仍保有所有 LCD 功能。" />
+	<string key="helpPanel-cbLongEncDuration" value="以前只用計時結束戰鬥時，倒數期間施放的治療會影響戰鬥的總持續時間，進而影響 ExtDPS。不勾選時，最後一次戰鬥動作之後的治療仍會記錄到戰鬥結束為止，但不會影響戰鬥的持續時間。" />
+	<string key="helpPanel-cbMiniClickThrough" value="啟用時，滑鼠操作不會影響迷你視窗。搭配透明度設定，就能同時看穿視窗並點擊後方的東西。當然，在停用滑鼠穿透之前，就無法用一般方式移動或關閉這個視窗。注意：在主視窗的「顯示迷你視窗」按鈕上按右鍵，可以切換這個選項。" />
+	<string key="helpPanel-cbMiniColumnAlign" value="啟用時，文字匯出會排成表格，每個儲存格都會補齊到該欄最長項目的長度。對齊效果取決於選擇的字型。建議使用 {NAME10} 這類格式代替 {name}，否則該欄可能會補太多空白。" />
+	<string key="helpPanel-cbMultiDamageIsOne" value="啟用時，一次帶有多種傷害類型的攻擊，例如「300 crushing, 5 poison and 5 disease damage」，會顯示為一次總攻擊：300/5/5 crushing/poison/disease，內部視為 310。停用時，每種傷害類型都會顯示為獨立的一次攻擊，也就是三次攻擊：300 crushing；5 poison；5 disease。把一次攻擊拆成多次，會影響命中率的計算。" />
+	<string key="helpPanel-cbOnlyGraphAllies" value="勾選時，簡易戰鬥長條圖只會顯示你的隊友。" />
+	<string key="helpPanel-cbOriginalLoglineCustomTriggers" value="啟用時，傳給自訂觸發器的是原始日誌行，而不是經插件修改或去掉時間戳記的版本。" />
+	<string key="helpPanel-cbOriginalLoglineViewLogs" value="啟用時，「檢視日誌」中顯示的是原始日誌行，而不是經插件修改的版本。" />
+	<string key="helpPanel-cbPetIsMaster" value="勾選時，召喚物不會顯示為獨立項目，而是當作主人底下的一個技能。不勾選時，召喚物會被視為獨立的戰鬥單位，有自己的統計，和主人無關。&#xA;這個設定不會追溯：已經發生的戰鬥不會因此合併或拆開召喚物與主人，只影響之後的戰鬥。&#xA;&#xA;&#xA;自從 LU19 之後，&lt;Purpose 標籤&gt; 只顯示在召喚物名字下方、不會出現在日誌檔中，解析器無法自動判斷召喚物屬於誰。" />
+	<string key="helpPanel-cbRecalcWardedHits" value="啟用時，緊接在護盾吸收之後的無傷害命中或減傷命中，會加上吸收量。Stoneskin 造成的無傷害命中無法重新計算。" />
+	<string key="helpPanel-cbRecordLogs" value="勾選時，ACT 會記錄戰鬥期間出現的所有日誌行。之後可以在戰鬥上按右鍵，選擇「檢視日誌」來瀏覽或搜尋。與預設設定相比，停用這個選項可減少略少於 45% 的記憶體使用量。匯出的 ACT 檔案會保留這些已記錄的日誌。" />
+	<string key="helpPanel-cbRestrictToAll" value="勾選時，每個戰鬥單位底下只有標示 (Ref)（參考）的傷害類型項目會完整建立。例如「Melee (Out)」不會再分別顯示 All、crush、slash，只會顯示合併 crush/slash 的 All。因為有 (Ref) 標記，crush 和 slash 仍可在「All Outgoing (Ref)」底下找到，只是清單會比較擁擠。&#xA;與預設設定相比，啟用這個選項可減少略少於 10% 的 CPU 使用量，以及略多於 10% 的記憶體使用量。不勾選時，所有項目都會依邏輯分類完整建立。" />
+	<string key="helpPanel-cbSExpEnd" value="看到「You gain experience!」時，視為戰鬥結束。&#xA;（出現「You convert experience into achievement experience!」也會觸發。）" />
+	<string key="helpPanel-cbSqlSafeMode" value="安全模式下，SQL 指令會一次送出一筆並檢查伺服器回應。否則指令會以每批 100 列送出，雖然比較快，但除錯比較困難。" />
+	<string key="helpPanel-cbSwarmIsMaster" value="啟用時，「Дух огня (персонажа)」、「Wässrige Horde des Character」等類似命名的召喚物，攻擊傷害會加到主人身上，而不是另外列為獨立項目。承受的攻擊*不會*轉到主人的資料。" />
+	<string key="helpPanel-cbUnblockFiles" value="從瀏覽器下載的檔案會帶有一個檔案屬性，讓 Windows 封鎖直接執行。這個設定會掃描 ACT 要使用的檔案與資料夾是否有這個檔案系統標記，並提供解除標記的選項。這對插件非常重要。" />
+	<string key="helpPanel-cbWebServerEnabled" value="ACT 網頁介面的外觀有點類似 EQ2 的 HTML 匯出。不同的是，網頁介面不是由中繼 HTML 檔構成，而是在收到請求時才產生 HTML。預設可以看到自動更新的目前戰鬥表格、迷你視窗文字（支援多組預設格式）、技能計時器，以及一個可瀏覽 ACT 記憶體中所有戰鬥資料的頁面。目前還沒有提供以這些資料為基礎的右鍵選單報表，但可以用插件擴充網頁介面。" />
+	<string key="helpPanel-cbWebServerShowReq" value="啟用時會顯示所有 HTTP 請求。否則像頁面中自動更新的部分或 .css/.js 檔這類請求會被隱藏（除非非常大）。一次對「/timers」的請求（一律顯示）也可能引發對「/ACT.js」、「/ACT.css」和「/timers.body」（選擇性顯示）的請求。" />
+	<string key="helpPanel-cbWmpRequireInvoke" value="要求音效在 UI 執行緒上播放。如果 ACT 在應該播放音效時似乎會卡住，就不要使用。" />
+	<string key="helpPanel-cbZoneAllListing" value="每個區域分支的第一筆戰鬥，可以是一個「All」項目，它會合併該區域其他戰鬥的所有資料。在該區域持續戰鬥時，All 項目會即時更新。All 戰鬥項目的內容，等同於把該區域所有戰鬥合併後的結果。&#xA;&#xA;與預設選項相比，停用這個選項可減少略多於 10% 的記憶體與 CPU 使用量。" />
+	<string key="helpPanel-ccDGAllyText" value="被標記為隊友的戰鬥單位名稱的文字色。" />
+	<string key="helpPanel-ccDGPersonalBackcolor" value="主表格中你自己那一列的背景色。" />
+	<string key="helpPanel-ccEncLabel1" value="所有敵人都被擊敗的戰鬥所使用的色彩。" />
+	<string key="helpPanel-ccEncLabel2" value="結果不明的戰鬥所使用的色彩。" />
+	<string key="helpPanel-ccEncLabel3" value="所有隊友都被擊敗的戰鬥所使用的色彩。" />
+	<string key="helpPanel-ColorRestart" value="變更這些色彩需要重新啟動 ACT。" />
+	<string key="helpPanel-CurrentExports" value="勾選後會建立一個自訂 HTML 頁面，內含自動更新的圖表或表格。頁面會依使用者指定的間隔自動重新整理，大致即時地呈現戰鬥狀況。" />
+	<string key="helpPanel-ddlGraphPriority" value="這個設定會變更產生圖表的優先權。每個程式都有優先權，預設通常是「一般」，優先權決定目前工作能分到多少 CPU 時間。設為「最低（閒置）」時，產生圖表只會使用其他程式沒用到的 CPU 時間；如果 EQ2 正在執行，幾乎分不到時間。「一般」優先權會讓 ACT 和其他工作（例如 EQ2）分到相同的 CPU 時間。「高於一般」（不建議）會讓產生圖表的優先權高於大部分程式，可能讓 EQ2 明顯卡頓或短暫停頓。產生圖表時，ACT 的介面也可能沒有回應。" />
+	<string key="helpPanel-ddlLanguage" value="這會把解析引擎切換到另一種語言，或切換成只用技能計時器的模式。" />
+	<string key="helpPanel-defaultText" value="將滑鼠移到項目上，可以檢視更詳細的說明。" />
+	<string key="helpPanel-ExFTPPASV" value="如果你在路由器後面或有多張網路卡，可能需要使用被動模式傳輸。如果目標 FTP 伺服器也處在相同狀況（只能用 PASV），你就必須使用主動模式。兩台都需要 PASV 模式的電腦之間無法建立 FTP 傳輸。" />
+	<string key="helpPanel-gbOdbcHacks" value="這個區段包含一些規則：當連線字串符合規則時，會修改所有送往資料來源的指令。可以按「重設」按鈕預先填入已知的規則作為參考。" />
+	<string key="helpPanel-GraphSize" value="這會設定 HTML 匯出與 EQ2 檢視時的圖表圖片尺寸。" />
+	<string key="helpPanel-GraphType" value="選擇主要戰鬥畫面的圖表繪製方式。" />
+	<string key="helpPanel-invertLuminosity" value="這些設定會反轉插件可能定義的色彩（例如主表格儲存格色彩）的亮度值。純灰色反轉後不變，但你可以對反轉後的值套用偏移來調亮／調暗色彩，並整體增加／減少色彩飽和度。這些設定不會變更上方明確定義的色彩。" />
+	<string key="helpPanel-IO_ExportAct" value="這個功能會匯出一個壓縮的二進位檔，之後可以由 ACT 匯入來重建戰鬥。如果想把多場戰鬥匯出成一個檔案，請使用主畫面分頁的「顯示核取方塊」功能。" />
+	<string key="helpPanel-IO_ExportHtml" value="這個功能會把所選的戰鬥匯出成單一個靜態 HTML 檔，由 JavaScript 和 CSS 控制。" />
+	<string key="helpPanel-IO_ImportAct" value="這個功能專門用來匯入由 ACT 匯出的 *.act 檔案。" />
+	<string key="helpPanel-IO_ImportClip" value="按「從剪貼簿匯入」按鈕，就會像匯入日誌檔一樣匯入剪貼簿內容。" />
+	<string key="helpPanel-IO_ImportLog" value="選擇要解析的檔案前，請先選擇開始與結束點。" />
+	<string key="helpPanel-IO_XmlFile" value="這個功能是應使用者要求加入的。我不知道它有什麼實際用途。" />
+	<string key="helpPanel-lblExFileLines" value="ACT 建立的巨集檔最多只會包含這麼多個指令。注意：EQ2 在伺服器端有過濾機制，防止在公開頻道洗頻。無論如何，短時間內在公開頻道都無法超過 16 個聊天指令。" />
+	<string key="helpPanel-lblExportSound" value="ACT 建立剪貼簿匯出、巨集匯出等內容時（不論是手動或戰鬥後立即建立）播放的音效。" />
+	<string key="helpPanel-lblSplitFile" value="只要檔案沒有被其他程式鎖住，ACT 在開啟或關閉檔案時（超過這個大小）會嘗試把檔案改名為加上日期的名稱。" />
+	<string key="helpPanel-lblWebServerPort" value="接受 HTTP 請求的監聽連接埠。如果使用非標準連接埠（80 以外），用戶端必須在網址中加上連接埠，例如：http://127.0.0.1:80/" />
+	<string key="helpPanel-LogPriority" value="這個設定會變更一般日誌解析的優先權。每個程式都有優先權，預設通常是「一般」，優先權決定目前工作能分到多少 CPU 時間。設為「最低（閒置）」時，日誌解析只會使用其他程式沒用到的 CPU 時間；如果 EQ2 正在執行，幾乎分不到時間。「一般」優先權會讓 ACT 和其他工作（例如 EQ2）分到相同的 CPU 時間。&#xA;&#xA;如果 EQ2 執行時 ACT 似乎跟不上日誌解析，可以考慮設為「高於一般」。&#xA;&#xA;要讓這個設定生效，必須重新啟動 ACT，或關閉後重新開啟目前的日誌。" />
+	<string key="helpPanel-Options_MiniParse" value="迷你統計視窗是一個小型的純文字畫面，顯示目前的戰鬥。按角落的紅色按鈕也可以顯示圖表。要變更顯示的資訊，請為新的匯出格式建立一組預設格式。" />
+	<string key="helpPanel-Options_Odbc" value="這個區段用來把 ACT 資料匯出到 SQL 資料來源。ACT 使用 ODBC 連線到這些資料來源，本機必須安裝對應資料來源類型的 ODBC 驅動程式。" />
+	<string key="helpPanel-Options_SelectiveParsing" value="選擇性解析的用途是限制顯示的資料。左側的清單決定哪些戰鬥單位會用於資料／匯出。" />
+	<string key="helpPanel-Options_Sound" value="這個面板用來設定 ACT 在不同事件時發出的各種音效。指令音效是指你在遊戲中輸入文字與 ACT 互動時，例如「/act end」或「/e end」。其他音效則是 ACT 為了其他目的想引起你注意時，例如有更新，甚至是播放不存在的音效時發生錯誤。&#xA;&#xA;下方的選項按鈕用來切換 ACT 透過哪一種 API 發出音效。Windows API 非常基本，是為了相容性而保留；大部分情況下 WMP 就足夠了。" />
+	<string key="helpPanel-Options_TableAttackType" value="這些是在樹狀檢視中點選「crush」或「Smite」這類節點時，主畫面表格會顯示的欄位。這個表格會列出所選技能名稱的每一次戰鬥動作。" />
+	<string key="helpPanel-Options_TableCombatant" value="這些是在樹狀檢視中點選「PlayerName」或「MobName」這類節點時，主畫面表格會顯示的欄位。這個表格會列出該戰鬥單位的所有傷害類型分類。" />
+	<string key="helpPanel-Options_TableDamageType" value="這些是在樹狀檢視中點選「Outgoing Damage」或「Healed」這類節點時，主畫面表格會顯示的欄位。這個表格會列出所選傷害類型分類底下的所有技能名稱。" />
+	<string key="helpPanel-Options_TableEnc" value="這些是在樹狀檢視中點選「Mobname - [1:23] 12:01:02 PM」這類節點時，主畫面表格會顯示的欄位。這個表格會列出所選戰鬥的所有戰鬥單位。" />
+	<string key="helpPanel-Options_TableZone" value="這些是在樹狀檢視中點選「Import/Merge [1]」或「ZoneName [3] 12:00:00 PM」這類節點時，主畫面表格會顯示的欄位。這個表格會列出該節點（區域）的所有戰鬥。" />
+	<string key="helpPanel-rbSParseFull" value="完整選擇性解析只應在附近有其他隊伍的小隊中使用。戰鬥開始時，設定就會鎖定在該場戰鬥。使用這個功能可能讓 ExtDPS 的計算結果和其他 ACT 或其他解析器不同，取決於它們使用的限制選項。戰鬥發生後，除非重新解析那場戰鬥，否則無法再新增或移除戰鬥單位。完整選擇性解析會造成資料缺口，在用 ACT 分析戰鬥或統計時不應使用，因為它無法呈現戰鬥的完整「全貌」。" />
+	<string key="helpPanel-SampleType" value="這些設定決定 X 軸上有多少個 DPS 取樣點。如果戰鬥長一分鐘，選擇「固定 DPS 取樣數（6）」時，X 軸上會有六個點，每 10 秒一個。選擇「每 15 秒取樣一次 DPS」時，會有四個 DPS 點，每 15 秒一個。固定取樣數適合讓圖表無論戰鬥多長都容易閱讀；固定取樣間隔則適合和其他時間軸比較。" />
+	<string key="helpPanel-soundTts-correction" value="使用正規表示式找出 TTS 字串中的部分內容，並替換成指定的修正文字。主要用來修正發音。" />
+	<string key="helpPanel-soundTts-lblTtsMethod" value="目前使用的 TTS 引擎方式" />
+	<string key="helpPanel-soundTts-linkTtsCpl" value="開啟傳統的「文字轉換語音」控制台。Windows 10/11 的「設定」App 只影響 UWP 應用程式，不影響 ACT。" />
+	<string key="helpPanel-soundTts-rbTtsSapiDirect" value="直接使用 Windows SAPI。和另一個設定及其他 WAV 音效檔相比，音量曲線會不同。" />
+	<string key="helpPanel-soundTts-rbTtsSapiWav" value="使用 Windows SAPI 產生的暫存 WAV 檔。這個方式原本是為了在執行吃重 CPU 的遊戲時，無法穩定播放 TTS 的低效能電腦而設計。" />
+	<string key="helpPanel-soundTts-TestTts" value="輸入一段文字，用目前的規則與引擎朗讀" />
+	<string key="helpPanel-tbActTitle" value="這會變更 ACT 主視窗的標題文字。{0} 會換成匯入／匯出指示，{1} 換成戰鬥指示，{2} 換成日誌活動指示，{3} 換成目前區域名稱，{4} 換成目前的日誌時間，{5} 換成目前的估計時間。&#xA;&#xA;預設：{0}{1}Advanced Combat Tracker{2} - {3} - Log Time: {4} (Est. {5})" />
+	<string key="helpPanel-tbCharName" value="開啟日誌檔時會忽略這個設定；但如果 ACT 只當作離線解析器使用，就會用這個設定填入你的名字，而不是使用「YOU」。" />
+	<string key="helpPanel-tbConvertXml" value="你可以把 ACT 設定檔的一部分貼到這個文字方塊，轉換成分享片段。其他人複製這個片段並按角落的 [匯入 XML] 按鈕，就能匯入其中的設定。" />
+	<string key="helpPanel-tbExFileName" value="這個匯出檔名是相對於遊戲資料夾的路徑，也可以是絕對路徑。" />
+	<string key="helpPanel-TextFormatAddPreset" value="把這些格式選項儲存到下拉清單。" />
+	<string key="helpPanel-TextFormatAllies" value="隊友格式字串。（第一行格式）" />
+	<string key="helpPanel-TextFormatAlliesOnly" value="勾選時，只有在戰鬥中被證實是隊友的戰鬥單位才會包含在匯出中，包括治療你或其他已證實的隊友，或攻擊你的敵人。如果整場戰鬥都沒有任何隊友，則會匯出所有戰鬥單位。" />
+	<string key="helpPanel-TextFormatAlliesStats" value="勾選時，隊友的總計會加在一般匯出內容的前面。" />
+	<string key="helpPanel-TextFormatPlayers" value="每位玩家的格式字串。（重複格式）" />
+	<string key="helpPanel-TextFormatPreset" value="用已儲存的預設格式取代目前的格式。" />
+	<string key="helpPanel-TextFormatRemovePreset" value="從下拉清單移除目前選擇的格式。" />
+	<string key="helpPanel-TextFormatSort" value="這個格式選項使用的排序方式。" />
+	<string key="helpPanel-xmlShare" value="這個區段用來匯入自訂觸發器或技能計時器等小型設定片段。這些片段通常是從遊戲聊天中解析出來，但也可以從其他地方複製後貼上。&#xA;&#xA;在聊天中偵測到 XML 片段時，預設會在第三個（黃色）清單方塊中顯示角色名稱與資料類型。你可以點選該資料，在右側文字方塊中檢視內容，然後選擇匯入或刪除。&#xA;&#xA;如果想一律匯入某個角色的資料，可以在黃色清單方塊上方的文字方塊輸入角色名稱，再按上方的「新增」按鈕。同樣地，也有一份一律忽略其資料的角色清單。你可以取消勾選暫時停用某個接受／拒絕項目，或直接在任一清單使用「移除」按鈕。&#xA;&#xA;你也可能從其他來源拿到為這個功能製作的 XML 片段。不必請別人用密語傳給你，可以直接貼到「匯入／刪除」按鈕上方較大的文字方塊，它就會以自訂項目出現，讓你匯入或刪除。&#xA;&#xA;要用自己的資料建立片段，請到「技能計時器」選項頁面或「自訂觸發器」分頁，在清單項目上按右鍵，選擇「複製為可分享的 XML」。如果要在 EQ2 聊天中傳送，XML 片段必須單獨傳送，不能包含其他聊天內容或空格。" />
+	<string key="helpPanel-xmlSubscription" value="這個區段用來與外部的 ACT 設定保持同步。XML 設定檔可以放在網路上，ACT 可以在啟動時或依需求檢查這些檔案是否有更新（依時間戳記判斷），並可設定為自動匯入，或在有更新時通知使用者。&#xA;&#xA;上方的清單方塊會列出已在監看的外部檔案網址。要新增項目，請在標示的文字方塊中輸入網址，選擇更新選項後按「新增／編輯」。更新選項可以讓 ACT 檢查但忽略已更新的檔案、用訊息方塊通知你，或在偵測到更新時自動匯入外部 XML 檔案。「查詢網址」按鈕會在網址有效時列出其大致內容，以及被標記為變更的時間。「在瀏覽器中檢視」連結會用預設瀏覽器開啟網址。&#xA;&#xA;「立即檢查」按鈕會依需求檢查所有網址是否有變更，並勾選已更新的檔案。如果網址已更新但設為忽略，會以灰色勾號標示。你可以點選項目手動勾選或取消勾選。&#xA;&#xA;「更新勾選項目」按鈕會匯入所有以一般勾號標示的項目，無論是否偵測到變更。" />
+	<string key="htmlText-currentEncounter" value="目前戰鬥" />
+	<string key="htmlText-lastEnc" value="上一場戰鬥" />
+	<string key="htmlText-lastUpdated" value="最後更新： " />
+	<string key="htmlText-return" value="回到索引" />
+	<string key="htmlText-timers" value="計時器視窗" />
+	<string key="ioExport" value="匯出戰鬥" />
+	<string key="ioExportAct" value="匯出為 *.act 檔" />
+	<string key="ioExportHtml" value="匯出為 HTML 頁面" />
+	<!--ioImport -> Import/Export tab treeview-->
+	<string key="ioImport" value="匯入戰鬥" />
+	<string key="ioImportAct" value="匯入 *.act 檔" />
+	<string key="ioImportClip" value="匯入剪貼簿" />
+	<string key="ioImportLog" value="匯入日誌檔" />
+	<string key="ioOdbc" value="匯出到 SQL/ODBC" />
+	<string key="ioXmlFile" value="匯出為 XML 檔" />
+	<string key="messageBox-avoidanceCopyDetail" value="&#xA;&#xA;要把這些內容複製到 Windows 剪貼簿嗎？" />
+	<string key="messageBox-clipboardNoText" value="剪貼簿內容無法轉換成純文字資料。" />
+	<string key="messageBox-clipConnectError" value="&#xA;&#xA;指定的電腦是否正在執行 ACT Clipboard Sharer 程式？&#xA;&#xA;如果遊戲和 ACT 在同一台電腦上執行，請不要使用這個功能" />
+	<string key="messageBox-cullHistory" value="已刪除 {0} 筆紀錄（共 {1} 筆）。" />
+	<string key="messageBox-duplicatePlugin" value="插件 {0} 似乎被重複載入了。" />
+	<string key="messageBox-eq2FolderWizard" value="偵測到的 EQ2 路徑：&#xA;{0}&#xA;&#xA;這樣正確嗎？" />
+	<string key="messageBox-eq2NotFound" value="在這個資料夾中找不到 EverQuest2.exe。如果你使用的是國際版，可能需要選擇「LP_REGION_??_??」資料夾。" />
+	<string key="messageBox-exportNoEncounters" value="請在樹狀檢視中選擇一場戰鬥。" />
+	<string key="messageBox-exportNoOptions" value="請選擇要在匯出中顯示的內容。" />
+	<string key="messageBox-feedbackNoComments" value="你沒有輸入任何意見。" />
+	<string key="messageBox-feedbackNoEmail" value="你沒有輸入電子郵件地址。如果你需要技術支援或協助，將無法聯絡你。&#xA;如果你回報的是罕見的錯誤，沒有你提供更多資訊，可能無法修正。&#xA;&#xA;確定要讓電子郵件留白嗎？" />
+	<string key="messageBox-feedbackShort" value="你的意見似乎很短。如果你是在回報問題，描述得越詳細越好。如果問題描述不夠，我只能用猜的……可能完全無法回覆。&#xA;&#xA;要繼續送出意見嗎？" />
+	<string key="messageBox-feedbackSuccess" value="意見已送出。" />
+	<string key="messageBox-ftpConnectionTest" value="測試期間 ACT 可能會沒有回應。請在測試進行時至少等待 30 秒；如果出現防火牆通知，請允許存取。" />
+	<string key="messageBox-ftpTestSuccess" value="&#xA;&#xA;=============================&#xA;測試成功完成。&#xA;&#xA;" />
+	<string key="messageBox-htmlNoFileAccess" value="無法寫入必要的檔案。&#xA;&#xA;{0}" />
+	<string key="messageBox-importDateTimeFail" value="在檔案中找不到指定的日期範圍。" />
+	<string key="messageBox-importHistoryNoLogMatch" value="找不到可能包含此日期範圍的角色日誌檔，請自行找出這個檔案。" />
+	<string key="messageBox-importParseError" value="解析時發生無法復原的錯誤：&#xA;{0}&#xA;解析位置：{1}&#xA;&#xA;{2}&#xA;&#xA;要忽略這個錯誤並繼續嗎？" />
+	<string key="messageBox-invalidRegex" value="正規表示式的語法有問題：&#xA;{0}&#xA;&#xA;請按「正規表示式」連結，或到論壇取得建立 Regex 比對的更多協助。" />
+	<string key="messageBox-localSecurityPolicy" value="因為本機的安全性設定，程式不允許執行這個操作。&#xA;如果你是從網路上的電腦執行這個程式，請複製到本機後再執行。&#xA;&#xA;" />
+	<string key="messageBox-noFileFound" value="指定的路徑不存在。" />
+	<string key="messageBox-odbcDropTables" value="這個程序會刪除所有 ACT 相關的資料表資料，並從資料庫移除這些資料表。&#xA;完成後無法復原，必須重新建立資料表，ACT 才能再次儲存資料。&#xA;&#xA;確定要繼續嗎？" />
+	<string key="messageBox-openLogWizard" value="&#xA;顯示的日誌檔是你想用 ACT 開啟的那一個嗎？" />
+	<string key="messageBox-openLogWizardNoFolder" value="這個資料夾裡沒有 logs 資料夾。必須在 EQ2 中啟用日誌記錄才能使用 ACT。在 EQ2 中輸入「/log」可以查看日誌記錄狀態。" />
+	<string key="messageBox-openLogWizardNoLogs" value="這個資料夾或子資料夾中似乎沒有任何日誌。必須在 EQ2 中啟用日誌記錄才能使用 ACT。在 EQ2 中輸入「/log」可以查看日誌記錄狀態。" />
+	<string key="messageBox-playerRemoveError" value="請在清單中選擇要移除的名稱。" />
+	<string key="messageBox-pluginCompileError" value="編譯插件原始碼檔時發生錯誤。&#xA;&#xA;詳細資訊請參考「插件資訊」面板。" />
+	<string key="messageBox-pluginImageError" value="所選檔案不是有效的 ACT 插件，或已經損壞。" />
+	<string key="messageBox-pluginInvalid" value="這個組件沒有實作 ACT 插件介面的類別，或是掃描組件時發生錯誤。" />
+	<string key="messageBox-removePlugin" value="確定要移除插件 {0} 嗎？" />
+	<string key="messageBox-searchResults" value="搜尋到 {0} 筆結果。" />
+	<string key="messageBox-sortingColumnError" value="請選擇一個要排序的欄位。" />
+	<string key="messageBoxText-abilityRedirectError" value="請填寫「技能」與「轉給」兩個欄位，並選擇技能類型。" />
+	<string key="messageBoxText-addCalcTimer" value="最短的計算冷卻時間已傳送到技能計時器選項。要現在新增／取代這個計時器嗎？" />
+	<string key="messageBoxText-AlreadyLoadedAssembly" value="這個檔案已經載入記憶體。請先重新啟動 ACT 再繼續。" />
+	<string key="messageBoxText-colorRestart" value="請重新啟動 ACT 以完成這些色彩變更。" />
+	<string key="messageBoxText-combatantRenameError" value="請填寫「之前」與「之後」兩個欄位。" />
+	<string key="messageBoxText-ctBenchComplete1" value="基準效能測試花費的時間太短，沒有參考價值。請選擇另一場日誌行數更多的戰鬥。" />
+	<string key="messageBoxText-ctBenchComplete2" value="效能測試完成。&#xA;&#xA;找出比基準耗費多很多倍的自訂觸發器加以最佳化；或者，如果還沒限定區域，可以把它們限定在特定區域。" />
+	<string key="messageBoxText-ctBenchNoSelection" value="請在左側的樹狀檢視中選擇一場戰鬥。" />
+	<string key="messageBoxText-ctBenchSmallSelection" value="請選擇日誌行數超過 1000 行的戰鬥。" />
+	<string key="messageBoxText-customTriggerDeleteMultiple" value="確定要刪除「{1}」底下的 {0} 個自訂觸發器嗎？" />
+	<string key="messageBoxText-exFilePrefixBlank" value="讓這個欄位留白很危險：除非使用的剪貼簿格式在每一行前面都正確加上頻道指令，否則產生的巨集檔將無法運作。" />
+	<string key="messageBoxText-fatalUnhandledException" value="發生未處理的例外狀況，ACT 可能會關閉。&#xA;按 Ctrl-C 可以複製這個訊息方塊。&#xA;&#xA;{0}" />
+	<string key="messageBoxText-getPlugins409" value="遠端伺服器回傳 409 狀態錯誤。&#xA;&#xA;這可能是防機器人機制。如果你正在使用 VPN，請試著關掉 VPN 再下載。" />
+	<string key="messageBoxText-getPlugins429" value="遠端伺服器回傳 429 狀態錯誤。&#xA;&#xA;這可能表示你最近太多次存取這個資源，請稍後再試。" />
+	<string key="messageBoxText-getPluginsApplied" value="插件已新增並啟動。" />
+	<string key="messageBoxText-getPluginsAppliedZip" value="已從 ZIP 新增並啟動 {0} 個插件。" />
+	<string key="messageBoxText-getPluginsApplyFail" value="下載的檔案中沒有可以載入的插件。" />
+	<string key="messageBoxText-getPluginsUnknownFile" value="下載的檔案不是預期的插件類型。" />
+	<string key="messageBoxText-importAbort" value="要中止匯入程序嗎？" />
+	<string key="messageBoxText-noPluginPath" value="找不到插件檔案「{0}」。你是要使用「取得插件」對話方塊嗎？" />
+	<string key="messageBoxText-pluginInternetBlocked" value="{0}&#xA;&#xA;---&#xA;&#xA;建議：插件（{1}）可能因為被標記為來自網際網路而無法載入。請在檔案上按右鍵，選擇「內容」，然後解除封鎖。&#xA;&#xA;如果這個插件還附帶其他檔案，也請一併解除封鎖。" />
+	<string key="messageBoxText-pluginWizParserAdded" value="解析插件已新增並啟動。" />
+	<string key="messageBoxText-restartAct" value="必須重新啟動 ACT 才能套用變更。" />
+	<string key="messageBoxText-spellTimerDeleteMultiple" value="確定要刪除「{1}」底下的 {0} 個技能計時器嗎？" />
+	<string key="messageBoxText-startupWizEQ2" value="ACT 會用於 EverQuest II 嗎？" />
+	<string key="messageBoxText-startupWizFF14" value="ACT 會用於 Final Fantasy XIV 嗎？" />
+	<string key="messageBoxText-startupWizManualSelect" value="請手動選擇你的遊戲日誌檔。" />
+	<string key="messageBoxText-startupWizParserWarn" value="簡易偵測顯示你可能已經啟用了一個解析插件。新增其他插件前，請先檢查「插件」分頁。" />
+	<string key="messageBoxText-unblock1a" value="下列 {0} 個檔案是從網際網路下載的，目前仍被封鎖：&#xA;&#xA;{1}&#xA;&#xA;要解除封鎖嗎？按 [取消] 以後就不再詢問。" />
+	<!--messageBoxText-unblock1b -> A count of additional blocked files not listed.-->
+	<string key="messageBoxText-unblock1b" value="還有 {0} 個檔案..." />
+	<string key="messageBoxText-unblockFail" value="並非所有檔案都能解除封鎖。請試著以系統管理員身分執行 ACT。&#xA;&#xA;{0}" />
+	<string key="messageBoxText-viewLogsDisabled" value="ACT 目前不允許將日誌行和戰鬥物件一起儲存。&#xA;&#xA;請在「其他」選項頁面找到「解析時記錄所有日誌行。」這個選項。" />
+	<string key="messageBoxText-xmlShareInvalid" value="這個功能只用於匯入 XML 分享片段。如果要匯入 XML 設定檔，請使用「選項」→「設定匯入／匯出」中的「匯入」按鈕。" />
+	<string key="messageboxText-xmlShareUnknown" value="{0}：沒有任何 XML 片段處理程式將這個片段標記為已處理。這種分享類型是否需要插件？" />
+	<string key="messageBoxText-xmlSnippetNotUsed" value="{0}：沒有任何 XML 片段處理程式將這個片段標記為已使用。這種分享類型可能需要插件。" />
+	<string key="messageBoxText-xmlSubsImportNoUpdates" value="沒有需要更新的外部 XML 檔案。" />
+	<!--messageBoxText-xmlSubsImportQuestion1 -> {0} is a URL-->
+	<string key="messageBoxText-xmlSubsImportQuestion1" value="{0} -- 已過時。&#xA;&#xA;" />
+	<!--messageBoxText-xmlSubsImportQuestion2 -> {0} is a URL-->
+	<string key="messageBoxText-xmlSubsImportQuestion2" value="警告：{0} -- 已過時但被設為忽略。&#xA;&#xA;" />
+	<string key="messageBoxText-xmlSubsImportQuestion3" value="要現在匯入嗎？" />
+	<string key="messageBoxText-xmlSubsUpdatesComplete" value="已匯入 {0} 個外部 XML 檔案。" />
+	<string key="messageBoxTitle-abilityRedirectError" value="輸入無效" />
+	<string key="messageBoxTitle-addCalcTimer" value="現在新增計時器？" />
+	<string key="messageBoxTitle-avoidanceCopyDetail" value="每次命中平均迴避的傷害：{0}" />
+	<string key="messageBoxTitle-clipboardNoText" value="剪貼簿匯入失敗" />
+	<string key="messageBoxTitle-clipConnectError" value="剪貼簿連線失敗" />
+	<string key="messageBoxTitle-combatantRenameError" value="輸入無效" />
+	<string key="messageBoxTitle-ctBenchComplete" value="完成" />
+	<string key="messageBoxTitle-ctBenchInvalid" value="選擇無效" />
+	<string key="messageBoxTitle-cullHistory" value="清理歷史紀錄" />
+	<string key="messageBoxTitle-customTriggerDeleteMultiple" value="刪除多個觸發器？" />
+	<string key="messageBoxTitle-duplicatePlugin" value="重複的插件" />
+	<string key="messageBoxTitle-eq2FolderWizard" value="偵測到的 EQ2 資料夾" />
+	<string key="messageBoxTitle-eq2NotFound" value="無法確認選擇的資料夾" />
+	<string key="messageBoxTitle-error" value="錯誤" />
+	<string key="messageBoxTitle-exFilePrefixBlank" value="DoFileCommands 頻道前綴" />
+	<string key="messageBoxTitle-exportNoEncounters" value="沒有可匯出的內容" />
+	<string key="messageBoxTitle-fatalUnhandledException" value="嚴重錯誤 - 未處理的例外狀況" />
+	<string key="messageBoxTitle-feedbackFail" value="意見未送出" />
+	<string key="messageBoxTitle-feedbackNoConnect" value="無法連線到意見回報伺服器" />
+	<string key="messageBoxTitle-feedbackNoSend" value="傳送意見資料失敗" />
+	<string key="messageBoxTitle-feedbackWarning" value="意見回報警告" />
+	<string key="messageBoxTitle-fileError" value="檔案無法使用" />
+	<string key="messageBoxTitle-ftpTestFail" value="測試未完成" />
+	<string key="messageBoxTitle-ftpTestSuccess" value="測試完成" />
+	<string key="messageBoxTitle-getPluginsApplied" value="插件已套用" />
+	<string key="messageBoxTitle-getPluginsApplyFail" value="插件載入失敗" />
+	<string key="messageBoxTitle-getPluginsApplyFail2" value="套用插件時發生錯誤" />
+	<string key="messageBoxTitle-getPluginsError1" value="取得插件清單時發生錯誤" />
+	<string key="messageBoxTitle-getPluginsUnknownFile" value="未知的檔案類型" />
+	<string key="messageBoxTitle-historyDatabase" value="歷史資料庫" />
+	<string key="messageBoxTitle-htmlNoFileAccess" value="拒絕存取檔案" />
+	<string key="messageBoxTitle-importAbort" value="要中止嗎？" />
+	<string key="messageBoxTitle-importFail" value="解析失敗" />
+	<string key="messageBoxTitle-importParseError" value="解析失敗" />
+	<string key="messageBoxTitle-invalidRegex" value="無效的正規表示式" />
+	<string key="messageBoxTitle-loadError" value="載入錯誤" />
+	<string key="messageBoxTitle-localSecurityPolicy" value="安全性例外" />
+	<string key="messageBoxTitle-noFileFound" value="找不到檔案" />
+	<string key="messageBoxTitle-noPluginPath" value="瀏覽路徑無效" />
+	<string key="messageBoxTitle-odbcDropTables" value="移除 ACT ODBC 資料庫" />
+	<string key="messageBoxTitle-odbcHackError" value="無法新增 ODBC 修正規則" />
+	<string key="messageBoxTitle-odbcQueryError" value="ODBC 連線查詢失敗" />
+	<string key="messageBoxTitle-openLogWizard" value="偵測到的日誌檔" />
+	<string key="messageBoxTitle-openLogWizardNoFolder" value="沒有 logs 資料夾" />
+	<string key="messageBoxTitle-openLogWizardNoLogs" value="找不到日誌檔" />
+	<string key="messageBoxTitle-playerRemoveError" value="沒有選擇" />
+	<string key="messageBoxTitle-pluginCompileError" value="編譯錯誤" />
+	<string key="messageBoxTitle-pluginImageError" value="映像格式錯誤" />
+	<string key="messageBoxTitle-pluginInitFail" value="插件初始化失敗" />
+	<string key="messageBoxTitle-pluginInvalid" value="無效的插件" />
+	<string key="messageBoxTitle-pluginWizTitleError" value="無法取得插件標題" />
+	<string key="messageBoxTitle-removePlugin" value="要移除插件嗎？" />
+	<string key="messageBoxTitle-restartAct" value="重新啟動" />
+	<string key="messageBoxTitle-searchResults" value="搜尋完成" />
+	<string key="messageBoxTitle-serverStartError" value="無法啟動伺服器" />
+	<string key="messageBoxTitle-sortingColumnError" value="沒有選擇任何項目" />
+	<string key="messageBoxTitle-spellTimerDeleteMultiple" value="刪除多個技能計時器？" />
+	<string key="messageBoxTitle-startupLogError" value="載入上一個日誌檔時發生錯誤" />
+	<string key="messageBoxTitle-startupWizEQ2" value="EQ2？" />
+	<string key="messageBoxTitle-startupWizFF14" value="FFXIV？" />
+	<string key="messageBoxTitle-startupWizManualSelect" value="選擇日誌檔" />
+	<string key="messageBoxTitle-startupWizParserWarn" value="插件事件使用中" />
+	<string key="messageBoxTitle-unblock" value="要解除檔案封鎖嗎？" />
+	<string key="messageBoxTitle-unblockFail" value="解除封鎖失敗" />
+	<string key="messageBoxTitle-updateAct" value="要更新嗎？" />
+	<string key="messageBoxTitle-updateCheckFail" value="ACT 版本檢查失敗" />
+	<string key="messageBoxTitle-updateError" value="更新時發生錯誤" />
+	<string key="messageBoxTitle-viewLogsDisabled" value="日誌記錄已停用" />
+	<string key="messageBoxTitle-xmlPrefError" value="XML 偏好設定錯誤" />
+	<string key="messageboxTitle-xmlShareError" value="新增 XML 分享時發生錯誤" />
+	<string key="messageBoxTitle-xmlShareError" value="解析 XML 分享時發生錯誤" />
+	<string key="messageBoxTitle-xmlSnippetError" value="新增 XML 分享時發生錯誤" />
+	<string key="messageBoxTitle-xmlSubsImportQuestion" value="XML 訂閱" />
+	<string key="messageBoxTitle-xmlSubsUpdatesComplete" value="更新完成" />
+	<string key="messageBox-updateAct" value="這會關閉程式並開始更新。&#xA;要繼續嗎？" />
+	<string key="messageBox-updateCheckFail" value="無法從網路取得版本資訊。&#xA;" />
+	<string key="messageBox-xmlPrefLoadError" value="XML 設定檔可能已損壞或無法使用。請考慮從「設定匯入／匯出」選項載入備份。" />
+	<!--messageBox-xmlReadError -> A non-syntax error when reading XML setting files-->
+	<string key="messageBox-xmlReadError" value="解析 XML 設定時發生錯誤：第 {0} 行（{1}）&#xA;{2}&#xA;&#xA;將嘗試使用預設設定" />
+	<!--messageBox-xmlSyntaxError -> The XML file was not parsable-->
+	<string key="messageBox-xmlSyntaxError" value="XML 設定檔可能已損壞或無法使用，適用的部分將載入預設值。&#xA;{0}" />
+	<string key="notifText-clipboardReadFail" value="無法從剪貼簿取得文字..." />
+	<string key="notifText-oldSslError" value="這個版本的 Windows 無法建立下載插件／更新所需的安全通道，你需要手動下載這個檔案。&#xA;&#xA;要用預設瀏覽器開啟檔案下載頁面嗎？" />
+	<string key="notifText-ongoingDownload" value="有一個下載花費的時間比預期更久。" />
+	<string key="notifText-unknownAssembly" value="下列組件無法辨識。如果它們是插件或來自插件，應該刪除或移到其他資料夾，以免發生「版本錯誤」的載入問題。&#xA;&#xA;{0}" />
+	<string key="notifText-UnzipError" value="下列檔案無法解壓縮：{0}" />
+	<string key="notifText-windowOutOfBounds" value="{0}（{1}）位於所有螢幕範圍之外，無法還原到原本的位置／大小。" />
+	<string key="notifText-xmlShareAdded" value="已將來自（{1}）的（{0}）新增到 ACT。" />
+	<string key="notifText-xmlShareDetected" value="在日誌檔中偵測到來自（{1}）的（{0}）。&#xA;&#xA;要匯入到 ACT 嗎？&#xA;&#xA;&#xA;&#xA;&#xA;[也可以在「選項」→「設定匯入／匯出」→「XML 分享片段」中找到]" />
+	<string key="notifText-xmlSnippetError" value="匯入這個 XML 片段時發生非預期的錯誤。&#xA;&#xA;{0}" />
+	<string key="notifText-xmlSnippetIncomplete" value="分享的 XML 似乎缺少匯入所需的屬性" />
+	<string key="notifText-xmlSnippetNotHandled" value="這個 XML 片段沒有被標記為已處理。這種分享類型是否需要插件？" />
+	<string key="notifTitle-clipboardReadFail" value="剪貼簿錯誤" />
+	<string key="notifTitle-imageSaveException" value="無法儲存圖片。" />
+	<string key="notifTitle-oldSslError" value="無法下載" />
+	<string key="notifTitle-ongoingDownload" value="下載進行中（{0}%）" />
+	<string key="notifTitle-unknownAssembly" value="ACT 資料夾中有無法辨識的組件。（按「顯示」開啟資料夾）" />
+	<string key="notifTitle-UnzipError" value="解壓縮錯誤" />
+	<string key="notifTitle-webserverError" value="網頁伺服器錯誤" />
+	<string key="notifTitle-webserverException" value="網頁伺服器已關閉" />
+	<string key="notifTitle-windowOutOfBounds" value="視窗超出畫面範圍" />
+	<string key="notifTitle-xmlShareAdded" value="ACT XML 分享" />
+	<string key="notifTitle-xmlSnippetError" value="XML 分享錯誤" />
+	<string key="notifTitle-xmlSnippetIncomplete" value="XML 分享不完整" />
+	<string key="notifTitle-xmlSnippetNotHandled" value="XML 分享未處理" />
+	<string key="opColorFont" value="色彩與字型設定" />
+	<string key="opColorGraphing" value="圖表" />
+	<string key="opColorMisc" value="其他" />
+	<string key="opColorUserInterface" value="主要使用者介面" />
+	<string key="opDataCorrection" value="資料修正" />
+	<string key="opDataCorrectionMisc" value="其他" />
+	<string key="opDataCorrectionRedirect" value="技能重新導向" />
+	<string key="opDataCorrectionRename" value="戰鬥單位改名" />
+	<string key="opEncCulling" value="戰鬥清理" />
+	<string key="opFileHTML" value="產生 HTML 檔案" />
+	<string key="opGraphing" value="圖表" />
+	<string key="opImportExport" value="設定匯入／匯出" />
+	<string key="opMainTable" value="主表格／戰鬥" />
+	<string key="opMainTableGen" value="一般" />
+	<string key="opMiniParse" value="迷你統計視窗" />
+	<!--opMisc -> Options tab treeview-->
+	<string key="opMisc" value="其他" />
+	<string key="opOutputDisplay" value="輸出顯示" />
+	<string key="opSelectiveParsing" value="選擇性解析" />
+	<string key="opSound" value="音效設定" />
+	<string key="opSoundTts" value="文字轉語音" />
+	<string key="opTableAttackType" value="攻擊類型檢視選項" />
+	<string key="opTableCombatant" value="戰鬥單位檢視選項" />
+	<string key="opTableDamageType" value="傷害類型檢視選項" />
+	<string key="opTableEncounter" value="戰鬥檢視選項" />
+	<string key="opTableZone" value="區域檢視選項" />
+	<string key="opTextExports" value="文字匯出設定" />
+	<string key="opWebServer" value="ACT 網頁伺服器" />
+	<string key="opXmlShare" value="XML 分享片段" />
+	<string key="opXmlSubs" value="XML 設定訂閱" />
+	<string key="sliderText-badPluginLocation" value="{0} 不應該從 ACT 的安裝資料夾載入，這可能造成檔案鎖定或其他難以診斷的問題。請把它移到子資料夾或其他位置，例如 %APPDATA%\Advanced Combat Tracker\Plugins\。" />
+	<string key="sliderText-logFileTimeError" value="這個日誌檔不適用於目前的解析插件。（無法讀取時間戳記）&#xA;&#xA;請確認你啟用的是正確的解析插件，而且*只*啟用一個解析插件。" />
+	<string key="sliderText-oldLog" value="目前開啟的日誌檔已經超過一週沒有修改。請確認遊戲中已開啟 /log，並且選擇了正確的日誌檔。" />
+	<string key="sliderText-pluginRestart" value="請重新啟動 ACT，以套用新的插件載入順序。" />
+	<string key="sliderTitle-badPluginLocation" value="插件位置不正確" />
+	<string key="sliderTitle-oldLog" value="舊的日誌檔" />
+	<string key="tooltip-regexWildcardWarn" value="沒有必要時，請小心使用 .* 這類萬用字元。" />
+	<string key="trayButton-benchShow" value="顯示效能測試" />
+	<string key="trayButton-continue" value="繼續" />
+	<string key="trayButton-ignore" value="暫時忽略" />
+	<string key="trayButton-ignoreRestart" value="忽略" />
+	<string key="trayButton-never" value="不再詢問" />
+	<string key="trayButton-no" value="否" />
+	<string key="trayButton-notNow" value="現在不要" />
+	<string key="trayButton-ok" value="確定" />
+	<string key="trayButton-openActLog" value="開啟錯誤紀錄" />
+	<string key="trayButton-openLogs" value="開啟日誌資料夾" />
+	<string key="trayButton-restartAct" value="重新啟動" />
+	<string key="trayButton-skip" value="略過" />
+	<string key="trayButton-yes" value="是" />
+	<string key="trayText-ctBench2" value="自訂觸發器的日誌解析已經落後 10 秒。你可能需要在「選項」頁面增加自訂觸發器執行緒，或最佳化目前的自訂觸發器以提高效率。&#xA;&#xA;要開啟自訂觸發器效能測試，找出有問題的自訂觸發器嗎？" />
+	<string key="trayText-encClearGcCollect" value="已配置記憶體差異 {0:0,0} 位元組" />
+	<string key="trayText-eventExceptions1" value="在過去一分鐘內，下列插件在事件處理程式中引發了例外狀況：&#xA;" />
+	<string key="trayText-eventExceptions2" value="{0} [{1} 次]" />
+	<string key="trayText-findZoneBusy" value="在日誌檔中尋找區域名稱似乎花了很久的時間。要略過掃描嗎？&#xA;&#xA;{0} {1:0,0} 位元組" />
+	<string key="trayText-globalMutex" value="已經有另一個 ACT 正在執行。請關閉所有執行中的 ACT，再重新啟動 ACT。&#xA;&#xA;在命令列參數加上&#xA;-skipmutex 可以停用這個警告；加上 -onlyone 可以阻止開啟新的執行個體。" />
+	<string key="trayText-LinuxConfigurationErrors" value="部分 Linux 使用者因為一項被視為「無法辨識」的 app.config 設定，無法在 ACT 中進行網路請求。這項設定是用來支援高 DPI 螢幕，其他情況下並不需要。&#xA;&#xA;要移除這項設定嗎？" />
+	<string key="trayText-parsingBusy" value="日誌行解析已經落後 10 秒。可能有訂閱 BeforeLogLine/OnLogLine 的插件以同步方式處理，花了太多時間。" />
+	<string key="trayText-restartACT" value="必須重新啟動 ACT 才能完成變更。&#xA;&#xA;{0}" />
+	<string key="trayText-xmlPrefErrorCount" value="載入設定時發生 {0} 個錯誤。&#xA;如果你剛更換 ACT 版本，這些錯誤可能是 ACT 設定名稱／位置改變造成的一次性結果。" />
+	<string key="trayTitle-ctBench" value="自訂觸發器處理落後" />
+	<string key="trayTitle-eventUnhandledException" value="事件處理程式發生未處理的例外狀況" />
+	<string key="trayTitle-findZoneBusy" value="正在掃描日誌檔" />
+	<string key="trayTitle-globalMutex" value="多個執行個體" />
+	<string key="trayTitle-LinuxConfigurationErrors" value="WebRequest 例外狀況" />
+	<string key="trayTitle-parsingBusy" value="日誌解析處理落後" />
+	<string key="trayTitle-restartAct" value="需要重新啟動 ACT" />
+	<string key="trayTitle-unhandledException" value="ACT 發生未處理的例外狀況" />
+	<string key="trayTitle-updateAvailable" value="ACT 有可用的更新" />
+	<string key="trayTitle-xmlPrefErrorCount" value="設定載入錯誤" />
+	<string key="ttOptionsXmlShare-invalidXml" value="XML 無效：請用這個欄位貼上 XML 分享文字" />
+	<string key="ttOptionsXmlShare-noName" value="必須輸入名稱" />
+	<string key="ttOptionsXmlShare-xmlMissingAttributes" value="分享的 XML 似乎缺少匯入所需的屬性" />
+	<string key="tts-commandTest" value="指令名稱" />
+	<!--tts-spellExpired -> Text to Speech: SpellName expired-->
+	<string key="tts-spellExpired" value="{0} 到期" />
+	<string key="tts-spellExpiredTest" value="技能名稱 到期" />
+	<!--tts-spellStarted -> Text to Speech: SpellName started-->
+	<string key="tts-spellStarted" value="{0} 開始" />
+	<string key="tts-spellStartedTest" value="技能名稱 開始" />
+	<!--tts-spellWarning -> Text to Speech: SpellName warning-->
+	<string key="tts-spellWarning" value="{0} 警告" />
+	<string key="tts-spellWarningTest" value="技能名稱 警告" />
+	<!--ui-customTriggerSearch -> Search terms for the Options tab to show Custom Trigger thread count-->
+	<string key="ui-customTriggerSearch" value="自訂觸發器執行緒" />
+	<string key="uiFormActMain-Title0" value="{0}{1}Advanced Combat Tracker{2} - {3} - 日誌時間：{4}（估計 {5}）" />
+	<!--uiFormActMain-Title1 -> Shown on the titlebar-->
+	<string key="uiFormActMain-Title1" value="*戰鬥中* " />
+	<string key="uiFormActMain-Title2a" value="日誌活動中" />
+	<string key="uiFormActMain-Title2b" value="日誌閒置" />
+	<string key="uiFormActMain-Title3" value="[匯出中]" />
+	<string key="uiFormActMain-Title4" value="[匯入中]" />
+	<string key="uiFormAvoidanceReport-avoidCount" value="次數" />
+	<string key="uiFormAvoidanceReport-avoidCount2" value="迴避次數" />
+	<string key="uiFormAvoidanceReport-avoidDamage" value="平均迴避的傷害" />
+	<!--uiFormAvoidanceReport-avoidLabel -> vs = verses, Avg = average-->
+	<string key="uiFormAvoidanceReport-avoidLabel" value="[{4}] {0} 的 {1} 對 {2} = 平均 {3:0}" />
+	<string key="uiFormAvoidanceReport-avoidTitle" value="{0} 的其他迴避報告（點選一列檢視詳細資料）" />
+	<string key="uiFormAvoidanceReport-avoidTitle2" value="{0} 的迴避報告（點選一列檢視詳細資料）" />
+	<string key="uiFormAvoidanceReport-avoidType" value="類型" />
+	<string key="uiFormAvoidanceReport-noDamage" value="無傷害（Stoneskin）" />
+	<string key="uiFormAvoidanceReport-percAvoids" value="佔迴避 %" />
+	<string key="uiFormAvoidanceReport-percSwings" value="佔攻擊 %" />
+	<string key="uiFormAvoidanceReport-specialTitle" value="{0} 的特殊攻擊報告" />
+	<string key="uiFormAvoidanceReport-swings" value="攻擊次數" />
+	<string key="uiFormAvoidanceReport-total" value="總計" />
+	<string key="uiFormByCombatantLookup-title" value="{0} 依戰鬥單位細分" />
+	<string key="uiFormCustomTriggerBenchmark-bench1" value="&lt;效能測試&gt;" />
+	<string key="uiFormCustomTriggerBenchmark-benchBaseline" value="&lt;基準效能測試...&gt;" />
+	<string key="uiFormCustomTriggerBenchmark-lineCount" value="這場戰鬥有 {0:#,0} 行日誌。" />
+	<string key="uiFormEncounterVcr-currentHealth" value="目前生命值：{0:0.00%}（共 {1:#,0}）" />
+	<string key="uiFormEncounterVcr-damageTaken" value="承受傷害：{0:0.00%}（共 {1:#,0}）" />
+	<string key="uiFormEncounterVcr-healingTaken" value="受到治療：{0:0.00%}（共 {1:#,0}）" />
+	<string key="uiFormEncounterVcr-linked" value="已連結 @ T+{0}" />
+	<string key="uiFormEncounterVcr-paused" value="已暫停 @ T+{0}" />
+	<string key="uiFormEncounterVcr-play" value="播放 @ T+{0}" />
+	<string key="uiFormEncounterVcr-play4" value="4 倍速播放 @ T+{0}" />
+	<string key="uiFormEncounterVcr-rewind" value="倒轉 @ T+{0}" />
+	<string key="uiFormExportFormat-edit" value="直接編輯" />
+	<string key="uiFormExportFormat-noSelection" value="尚未選擇元素" />
+	<string key="uiFormExportFormat-save" value="儲存" />
+	<string key="uiFormGetPlugins-headerLabel" value="插件說明（新增：{1} - 修改：{2} {3}）" />
+	<string key="uiFormImportProgress-batchStep" value="批次 {0} / {1}" />
+	<string key="uiFormImportProgress-complete" value="作業完成" />
+	<string key="uiFormImportProgress-importStats" value="{0:#,0} 秒&#xA;{1:#,0}&#xA;每秒 {2:#,0}&#xA;{3:#,0} k&#xA;{4:#,0} k/s" />
+	<string key="uiFormImportProgress-progressPerc" value="進度：{0}%" />
+	<string key="uiFormImportProgress-timeElapsed" value="作業經過時間：{0:#,0} 秒&#xA;" />
+	<string key="uiFormMiniParse-switchTooltip" value="切換文字與圖表模式" />
+	<string key="uiFormMiniParse-title" value="迷你統計" />
+	<string key="uiFormMiniParse-titleCombat" value="迷你統計 - *戰鬥中*" />
+	<string key="uiFormMiniParse-valueTooltip" value="值：{0:0} Y：{1}" />
+	<string key="uiFormPerformanceWizard-advanced" value="進階" />
+	<string key="uiFormPerformanceWizard-simple" value="簡易" />
+	<string key="uiFormResistsDeathReport-deathLegend" value="時間：傷害（傷害 - 治療）[傷害總計]&#xA;" />
+	<string key="uiFormResistsDeathReport-deathTitle" value="死亡報告" />
+	<string key="uiFormResistsDeathReport-reportCopyLeft" value="點擊複製到左側...&#xA;" />
+	<string key="uiFormSpellRecastCalc-delaysLabel" value="已勾選的間隔： " />
+	<string key="uiFormSpellRecastCalc-title" value="技能冷卻計算 - {0} -&gt; {1}" />
+	<!--uiFormSpellTimers-displayRemaining -> 01m 30s-->
+	<string key="uiFormSpellTimers-displayRemaining" value="{0:00}分 {1:00}秒{2}" />
+	<!--uiFormSpellTimers-displayTooltip -> 12s - SpellName-->
+	<string key="uiFormSpellTimers-displayTooltip" value="{0}秒 - {1}" />
+	<string key="uiFormSpellTimersPanel-optionsTooltip" value="按右鍵開啟選項" />
+	<!--uiFormSpellTimers-searchPH -> Placeholder to show when textbox is empty-->
+	<string key="uiFormSpellTimers-searchPH" value="搜尋名稱或提示文字" />
+	<string key="uiFormSqlQuery-connectionInfo" value="伺服器版本：{0}，資料庫：{1}，資料來源：{2}" />
+	<string key="uiFormSqlQuery-rowsAffected" value="&#xA;{0} - 受影響的資料列：{1}" />
+	<!--uiFormSqlQuery-tableCommitError -> 0 = timestamp, 1 = table row text, 2 = error text-->
+	<string key="uiFormSqlQuery-tableCommitError" value="&#xA;{0} - {1} 發生下列錯誤：{2} -- 已忽略。" />
+	<string key="uiFormStartupWizard-eq2FolderFound" value="已找到 EQ2 Logs 資料夾。" />
+	<string key="uiFormStartupWizard-eq2FolderFound2" value="找不到 EQ2 Logs 資料夾。" />
+	<string key="uiFormStartupWizard-eq2FolderTitle" value="選擇你的 EQ2 安裝資料夾" />
+	<string key="uiFormStartupWizard-loaded" value="按這裡選擇你的遊戲對應的插件..." />
+	<string key="uiFormStartupWizard-loading" value="請稍候..." />
+	<string key="uiFormStartupWizard-pluginInfo" value="新增：{1} - 修改：{2} {3}" />
+	<string key="uiFormStartupWizard-pluginLog" value="插件已選擇日誌檔。" />
+	<string key="uiFormStartupWizard-pluginLog2" value="日誌檔狀態不明，插件之後可能會重新產生。" />
+	<string key="uiFormTimeLine-alignType1" value="我方" />
+	<string key="uiFormTimeLine-alignType2" value="敵方" />
+	<string key="uiFormTimeLine-classType1" value="坦克" />
+	<string key="uiFormTimeLine-classType2" value="治療" />
+	<string key="uiFormTimeLine-classType3" value="近戰 DPS" />
+	<string key="uiFormTimeLine-classType4" value="其他 DPS" />
+	<string key="uiFormTimeLine-title1" value="時間軸 - {0} {1:0.00}%" />
+	<string key="uiFormTimeLine-title2" value="時間軸" />
+	<string key="uiFormTimeLine-toolTipError" value="這個提示太大了，請按滑鼠中鍵另外檢視。" />
+	<string key="uiFormUpdater-checking" value="正在從網路檢查版本..." />
+	<string key="uiFormUpdater-download1" value="正在下載更新...連線中..." />
+	<string key="uiFormUpdater-download2" value="正在下載更新：{0:#,0} / {1:#,0} KB。" />
+	<string key="uiFormUpdater-download3" value="正在下載更新：已讀取 {0:#,0} KB..." />
+	<string key="uiFormUpdater-download4" value="下載完成。按「更新」繼續。" />
+	<string key="uiFormUpdater-downloadError" value="更新時發生錯誤：&#xA;" />
+	<string key="uiFormUpdater-noUpdates" value="沒有可用的更新。" />
+	<string key="uiFormUpdater-updateAvailable" value="有新版本 {0} 可以更新。&#xA;按「下載」取得。" />
+	<string key="uiIoImportClip-clipStatus" value="Windows 剪貼簿中有 {0:#,0} 個字元。" />
+	<string key="uiIoImportClip-noText" value="剪貼簿中沒有文字資料。" />
+	<string key="uiIoXmlFile-exportCanceled" value="已取消匯出..." />
+	<string key="uiIoXmlFile-exportComplete" value="已完成匯出到 {0}。&#xA;經過 {1:0} 秒。" />
+	<string key="uiIoXmlFile-exporting" value="正在匯出 XML...&#xA;請稍候..." />
+	<string key="uiLoading-init10" value="InitACT 10...（設定日誌檔，掃描區域／名稱資訊）" />
+	<string key="uiLoading-init11" value="InitACT 11...（設定資料物件）" />
+	<string key="uiLoading-init12" value="InitACT 12...（掃描從網路下載而被封鎖的檔案）" />
+	<string key="uiLoading-init13" value="InitACT 13...（設定處理器親和性）" />
+	<string key="uiLoading-init14" value="InitACT 14...（初始化主表格樣式）" />
+	<string key="uiLoading-init15" value="InitACT 15...（驗證欄位與匯出變數）" />
+	<string key="uiLoading-init16" value="InitACT 16...（啟動日誌監看）" />
+	<string key="uiLoading-init17" value="InitACT 17...（重設分頁檢視）" />
+	<string key="uiLoading-init18" value="InitACT 18...（重設下拉選單樣式，檢查解析事件）" />
+	<string key="uiLoading-init19" value="InitACT 19...（檢查更新，設定初始檢視狀態）" />
+	<string key="uiLoading-init20" value="InitACT 20...（檢查插件）" />
+	<string key="uiLoading-init21" value="InitACT 21...（設定歷史資料庫）" />
+	<string key="uiLoading-init22" value="InitACT 22...（檢查 ACT 資料夾、XML 訂閱）" />
+	<string key="uiLoading-init23" value="InitACT 23...（檢查設定備份）" />
+	<string key="uiLoading-initExit" value="結束 InitACT..." />
+	<!--ui-loadingPlugin -> Shown during InitACT-->
+	<string key="ui-loadingPlugin" value="正在載入插件 {0}..." />
+	<string key="uiOpMisc-logPaused" value="解析已暫停..." />
+	<!--uiOpMisc-logPosition1 -> Shown in the Misc options panel-->
+	<string key="uiOpMisc-logPosition1" value="正在讀取 {0}&#xA;目前位置：{1:0,0}。" />
+	<string key="uiOpMisc-logPosition2a" value=" （落後 {0} 行。）" />
+	<string key="uiOpMisc-logPosition3" value=" （自訂觸發器落後 {0} 行。）" />
+	<string key="uiOpMisc-logPosition4" value="&#xA;正在同步附屬檔案： " />
+	<string key="uiOpMisc-logResumed" value="解析已繼續..." />
+	<string key="uiOptionsImportExport-xmlConverted" value="XML 已轉換。上方內容可以複製成 ACT 設定片段來貼上。" />
+	<string key="uiOptionsOdbc-connectSuccess" value="ODBC 連線成功" />
+	<string key="uiOptionsOdbc-tableCreated" value="已成功建立「{0}」。" />
+	<string key="uiOptionsOdbc-tableDropped" value="已成功刪除「{0}」。" />
+	<string key="uiOptionsOdbc-tableValidated" value="已成功驗證「{0}」。" />
+	<!--uiOptions-searchDefault -> What is shown in the searchbox when empty-->
+	<string key="uiOptions-searchDefault" value="搜尋選項..." />
+	<string key="uiOptionsSound-soundMethod" value="音效方式：" />
+	<string key="uiOptionsSound-ttsMethod" value="TTS 方式：" />
+	<string key="uiOptionsXmlShare-customEntry" value="* 自訂項目 *" />
+	<string key="uiOptionsXmlShare-pasteHere" value="（在這裡貼上 XML）" />
+	<string key="uiOpWebServer-sessionStats" value="本次統計 | 過去 10 秒&#xA;收到 {0:#,0} 位元組 | 收到 {3:0.00} KB/s&#xA;送出 {1:#,0} 位元組 | 送出 {4:0.00} KB/s&#xA;{2} 個不同的用戶端 | {5} 個不同的用戶端" />
+	<string key="uiPlugins-fileDetails" value="{3}&#xA;{0,0} 位元組，最後修改：{1} - {2}" />
+	<string key="ui-ReadLogClosed" value="日誌檔已關閉。" />
+	<!--ui-ReadLogException -> ReadLog throws an exception, this is displayed in the Options tab-->
+	<string key="ui-ReadLogException" value="系統訊息：{0}" />
+	<string key="ui-ReadLogPaused" value="解析已暫停..." />
+	<string key="ui-ReadLogResumed" value="解析已繼續..." />
+	<!--ui-spellTimerTooltip -> Abbreviated 's.' stands for seconds.-->
+	<string key="ui-spellTimerTooltip" value="{0} - {1} 秒。" />
+	<!--ui-tableColumnError -> Message shown in the main table when a cell's data provider throws an exception-->
+	<string key="ui-tableColumnError" value="錯誤" />
+	<string key="uiText-actExport1" value="匯出中..." />
+	<string key="uiText-actExport2" value="已匯出 {0}。" />
+	<string key="uiText-actExportError1" value="檔案錯誤：{0}" />
+	<string key="uiText-actExportError2" value="非預期的錯誤：{0}" />
+	<string key="uiText-actExportError3" value="解析 ACT/XML 檔案時發生錯誤：第幾行 #" />
+	<string key="uiText-actExportError4" value="ACT 檔案已損壞，可能是不相容的版本。&#xA;" />
+	<string key="uiText-assemblyReport1" value="&#xA;ACT 組件：" />
+	<string key="uiText-assemblyReport2" value="&#xA;插件組件：" />
+	<string key="uiText-assemblyReport3" value="&#xA;其他組件：" />
+	<string key="uiText-clipConnectDisc" value="未連線。" />
+	<string key="uiText-clipConnectError1" value="IP／連接埠的格式無效。" />
+	<string key="uiText-clipConnectFail" value="連線失敗。" />
+	<string key="uiText-clipConnectStart1" value="正在嘗試連線..." />
+	<string key="uiText-clipConnectStart2" value="已連線到 {0}:{1}。" />
+	<string key="uiText-customTriggerClear" value="清除項目" />
+	<string key="uiText-customTriggerColLogLine" value="日誌行" />
+	<string key="uiText-customTriggerColTimeStamp" value="時間戳記" />
+	<string key="uiText-customTriggerCopy1" value="複製搜尋結果" />
+	<string key="uiText-customTriggerCopy2" value="複製選取範圍" />
+	<string key="uiText-customTriggerCopy3" value="全部複製" />
+	<string key="uiText-customTriggerFindNext" value="找下一個" />
+	<string key="uiText-customTriggerFindPrev" value="找上一個" />
+	<string key="uiText-customTriggerSearch" value="搜尋觸發過的日誌行..." />
+	<string key="uiText-customTriggerSearchRegex" value="以正規表示式搜尋" />
+	<string key="uiText-customTriggerSearchText" value="以文字搜尋" />
+	<string key="uiText-exitAct" value="正在結束 ACT..." />
+	<string key="uiText-htmlComplete" value="已完成匯出到 {0}。&#xA;經過 {1} 秒。" />
+	<string key="uiText-htmlGen" value="正在產生 HTML...&#xA;" />
+	<string key="uiText-htmlWrite" value="正在將 HTML 寫入檔案..." />
+	<string key="uiText-odbcCalc" value="已在 {1} 秒內算出 {0} 的資料。" />
+	<string key="uiText-odbcComplete" value="ODBC 匯出已完成。&#xA;經過 {0} 秒。&#xA;{1} 個錯誤。" />
+	<string key="uiText-odbcComplete2" value="  錯誤說明請參考「一般選項」分頁的 ODBC 區段。" />
+	<string key="uiText-odbcGen1" value="{0}，{1}。&#xA;正在產生 SQL..." />
+	<string key="uiText-odbcGen2" value="{0}，{1}。&#xA;正在產生 SQL... {2}%" />
+	<string key="uiText-odbcGen3" value="{0}，{1}。&#xA;正在產生 SQL... {2}% | {3}%" />
+	<string key="uiText-odbcGen4" value="{0}，{1}。&#xA;正在產生 SQL... {2}% | {3}% | {4}%" />
+	<string key="uiText-odbcSending" value="{0}，{1}。&#xA;正在將 SQL 傳送到資料來源... {2}%" />
+	<string key="uiText-odbcSent" value="已在 {2} 秒內為 {1} 送出 {0:0,0} 個 SQL 指令。" />
+	<string key="uiText-odbcSent2" value="已在 {3} 秒內以 {1} 個指令為 {2} 送出 {0:0,0} 列。" />
+	<string key="uiText-pluginDefaultLabel" value="沒有狀態" />
+	<string key="uiText-pluginEnabled" value="已啟用" />
+	<string key="uiText-pluginInfoParts1" value="檔案名稱： " />
+	<string key="uiText-pluginInfoParts10" value="註解： " />
+	<string key="uiText-pluginInfoParts2" value="原始檔名： " />
+	<string key="uiText-pluginInfoParts3" value="檔案版本： " />
+	<string key="uiText-pluginInfoParts4" value="產品版本： " />
+	<string key="uiText-pluginInfoParts5" value="檔案描述： " />
+	<string key="uiText-pluginInfoParts6" value="產品名稱： " />
+	<string key="uiText-pluginInfoParts7" value="公司名稱： " />
+	<string key="uiText-pluginInfoParts8" value="著作權： " />
+	<string key="uiText-pluginInfoParts9" value="商標： " />
+	<string key="uiText-pluginInfoTitle1" value="組件資訊：&#xA;" />
+	<string key="uiText-pluginInfoTitle2" value="原始碼檔資訊：&#xA;" />
+	<string key="uiText-startupWizLogFileInfo" value="{0}\{1}&#xA;檔案大小：{2:0,0}  最後修改：{3}" />
+	<string key="uiText-xmlSubsQueryInfo" value="最後更新：{0} {1}" />
+	<string key="ui-webserverStatus" value="伺服器狀態" />
+	<string key="webDesc-browse" value="瀏覽 ACT 目前在記憶體中的所有表格。" />
+	<string key="webDesc-current" value="目前進行中的戰鬥都在這裡。頁面每 5 秒重新整理一次。" />
+	<string key="webDesc-mini" value="目前戰鬥的迷你視窗純文字畫面。頁面每 5 秒重新整理一次。" />
+	<string key="webDesc-timers" value="檢視 ACT 目前追蹤中的技能計時器表格。頁面每 2 秒重新整理一次。" />
+	<string key="webText-actUi" value="ACT 網頁介面" />
+	<string key="webText-browse" value="瀏覽" />
+	<!--webText-copyAll -> OBSOLETE-->
+	<string key="webText-copyAll" value="全部複製到剪貼簿" />
+	<string key="webText-currentEncounter" value="目前戰鬥" />
+	<string key="webText-currentNoEncounter" value="沒有戰鬥" />
+	<string key="webText-loading" value="載入中..." />
+	<string key="webText-miniNoEncounter" value="沒有戰鬥" />
+	<string key="webText-miniNoFormat" value="尚未選擇文字格式" />
+	<string key="webText-reload" value="重新載入" />
+	<string key="webText-timers" value="技能計時器" />
+	<string key="webText-timersNormal" value="一般檢視" />
+	<string key="webText-timersNoTimers" value="沒有要顯示的技能計時器。" />
+	<string key="webText-timersSimple" value="簡易檢視" />
+	<string key="webTitle-browse" value="瀏覽 ACT 的戰鬥資料" />
+	<string key="webTitle-current" value="目前戰鬥表格" />
+	<string key="webTitle-mini" value="目前迷你視窗文字" />
+	<string key="webTitle-timers" value="計時器視窗表格" />
+</InternalStrings>
